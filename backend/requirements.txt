@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+google-generativeai
+httpx
+python-dotenv
+firebase-admin
