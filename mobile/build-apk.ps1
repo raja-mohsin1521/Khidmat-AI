@@ -155,15 +155,15 @@ if (Test-Path $AndroidDir) {
 # 9. Compile the APK
 Write-Host "=== STEP 7: Compiling APK ==="
 Set-Location -Path $AndroidDir
-.\gradlew.bat assembleDebug
+.\gradlew.bat assembleRelease
 
 # 10. Copy and verify the final APK
-$ApkPath = Join-Path $AndroidDir "app\build\outputs\apk\debug\app-debug.apk"
-$DestApkPath = Join-Path $MobileDir "khidmat-ai-debug.apk"
+$ApkPath = Join-Path $AndroidDir "app\build\outputs\apk\release\app-release.apk"
+$DestApkPath = Join-Path $MobileDir "khidmat-ai-release.apk"
 if (Test-Path $ApkPath) {
     Copy-Item -Path $ApkPath -Destination $DestApkPath -Force
     Write-Host "=========================================="
-    Write-Host "SUCCESS! APK compiled locally."
+    Write-Host "SUCCESS! Standalone APK compiled locally."
     Write-Host "Output path: $DestApkPath"
     Write-Host "=========================================="
 } else {

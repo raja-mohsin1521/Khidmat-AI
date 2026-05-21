@@ -104,7 +104,7 @@ function RootStack() {
         </>
       ) : role === 'customer' ? (
         <>
-          <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'KhidmatAI' }} />
+          <Stack.Screen name="Home" component={HomeScreen} options={{ title: 'Khidmat Ai' }} />
           <Stack.Screen name="Providers" component={ProvidersScreen} options={{ title: 'Providers' }} />
           <Stack.Screen name="ConversationalBooking" component={ConversationalBookingScreen} options={{ headerShown: false }} />
           <Stack.Screen name="Booking" component={BookingScreen} options={{ title: 'Booking' }} />

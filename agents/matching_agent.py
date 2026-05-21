@@ -113,7 +113,7 @@ class MatchingAgent:
 
     def _generate_reasoning(self, provider: Dict) -> str:
         prompt = f"""
-        You are the MatchingAgent for KhidmatAI. Explain why this provider was chosen.
+        You are the MatchingAgent for Khidmat Ai. Explain why this provider was chosen.
         Provider: {provider['name']}
         Service: {provider['service_type']}
         Rating: {provider['rating']}

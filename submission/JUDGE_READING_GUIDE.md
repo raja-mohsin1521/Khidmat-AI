@@ -1,6 +1,6 @@
-# KhidmatAI — Judge Reading Guide
+# Khidmat Ai — Judge Reading Guide
 
-Welcome to KhidmatAI! We built a complex multi-agent orchestration platform that moves beyond simple LLM chatbots to deliver autonomous, intelligent home service matching in Pakistan. 
+Welcome to Khidmat Ai! We built a complex multi-agent orchestration platform that moves beyond simple LLM chatbots to deliver autonomous, intelligent home service matching in Pakistan. 
 
 Use this guide to navigate the repository and evaluate the project efficiently.
 

@@ -34,7 +34,7 @@ const LoginScreen = () => {
           {lang === 'ur' ? 'خوش آمدید!' : 'Khush Amdeed!'}
         </Text>
         <Text style={[styles.subtitle, lang === 'ur' && styles.urduSubtitle]}>
-          {lang === 'ur' ? 'دوبارہ خدمت اے آئی پر آپ کا خیر مقدم ہے۔' : 'Dobara KhidmatAI par aapka swagat hai.'}
+          {lang === 'ur' ? 'دوبارہ خدمت اے آئی پر آپ کا خیر مقدم ہے۔' : 'Dobara Khidmat Ai par aapka swagat hai.'}
         </Text>
       </View>
 

@@ -264,7 +264,7 @@ const HomeScreen = ({ navigation }: any) => {
                <View style={styles.logoCircle}>
                   <Ionicons name="sparkles" size={24} color={COLORS.primary} />
                </View>
-               <Text style={styles.logoText}>KhidmatAI</Text>
+               <Text style={styles.logoText}>Khidmat Ai</Text>
              </View>
              <TouchableOpacity style={styles.langBadge} onPress={toggle}>
                 <Ionicons name="language-outline" size={16} color={COLORS.primary} style={{ marginRight: 6 }} />

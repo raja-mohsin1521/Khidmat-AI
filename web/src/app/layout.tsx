@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "KhidmatAI - Pakistan's #1 Service Marketplace",
+  title: "Khidmat Ai - Pakistan's #1 Service Marketplace",
   description: "AI-powered service booking and matching for Pakistan.",
 };
 

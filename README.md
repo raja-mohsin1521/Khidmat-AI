@@ -1,4 +1,4 @@
-# KhidmatAI — Agentic Service Marketplace for Pakistan
+# Khidmat Ai — Agentic Service Marketplace for Pakistan
 
 > Connecting Pakistan's informal service economy through
 > AI agents, voice search, and conversational booking.
@@ -15,10 +15,10 @@
 - 📱 Android APK: [Release Artifacts Link]
 - 📊 Judge Reading Guide: [/submission/JUDGE_READING_GUIDE.md](file:///e:/Compitition/khidmat-ai/submission/JUDGE_READING_GUIDE.md)
 
-## What KhidmatAI Does
-KhidmatAI is a next-generation service marketplace designed specifically for the Pakistani market. It bridges the gap between millions of informal service providers (AC technicians, plumbers, tutors, etc.) and urban customers through a purely agentic, voice-first interface. Instead of navigating complex menus, users simply speak their needs in Urdu or English, and a swarm of AI agents handles the intent parsing, provider matching, dynamic pricing, and conversational booking.
+## What Khidmat Ai Does
+Khidmat Ai is a next-generation service marketplace designed specifically for the Pakistani market. It bridges the gap between millions of informal service providers (AC technicians, plumbers, tutors, etc.) and urban customers through a purely agentic, voice-first interface. Instead of navigating complex menus, users simply speak their needs in Urdu or English, and a swarm of AI agents handles the intent parsing, provider matching, dynamic pricing, and conversational booking.
 
-The platform empowers workers with a specialized portal for job management and availability, while providing customers with premium features like real-time tracking, AI-translated chat, and a robust loyalty program. By automating the high-friction parts of the service workflow—discovery, negotiation, and scheduling—KhidmatAI creates a reliable, scalable, and trust-based service ecosystem.
+The platform empowers workers with a specialized portal for job management and availability, while providing customers with premium features like real-time tracking, AI-translated chat, and a robust loyalty program. By automating the high-friction parts of the service workflow—discovery, negotiation, and scheduling—Khidmat Ai creates a reliable, scalable, and trust-based service ecosystem.
 
 ## System Architecture
 ```
@@ -116,14 +116,14 @@ The platform empowers workers with a specialized portal for job management and a
 - **Accuracy**: 96% intent accuracy vs 84% on base GPT-3.5 models.
 
 ## Setup Instructions
-1. `git clone https://github.com/team/khidmata-ai`
+1. `git clone https://github.com/raja-mohsin1521/Khidmat-AI.git`
 2. Configure `.env` with Firebase and Gemini API keys.
 3. Start Backend: `python backend/main.py`
 4. Start Web: `cd web && npm run dev`
 5. Start Mobile: `cd mobile && npx expo start`
 
 ## Baseline Comparison
-| Feature | Non-Agentic (Typical App) | KhidmatAI (Agentic) |
+| Feature | Non-Agentic (Typical App) | Khidmat Ai (Agentic) |
 |---------|---------------------------|----------------------|
 | Discovery | Search + Manual Filters | Multi-agent Intent Orchestration |
 | Booking | Fixed Form Steps | Dynamic Conversational Dialogue |

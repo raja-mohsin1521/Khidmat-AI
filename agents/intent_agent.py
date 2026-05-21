@@ -17,7 +17,7 @@ class IntentAgent:
         
         # System instruction — comprehensive multilingual prompt
         self.system_instruction = (
-            "You are a multilingual AI service request parser for KhidmatAI, Pakistan's informal service marketplace.\n"
+            "You are a multilingual AI service request parser for Khidmat Ai, Pakistan's informal service marketplace.\n"
             "INPUT: A user message in Urdu script, Roman Urdu, English, or mixed/code-switched language.\n\n"
             "OUTPUT: A single valid JSON object with EXACTLY these fields:\n"
             "{\n"

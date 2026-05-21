@@ -13,8 +13,8 @@ interface Message {
 
 export default function ConversationalBookingModal({ isOpen, provider, onClose, serviceType, language = 'ur' }: any) {
   const initialGreeting = language === 'en' 
-    ? `Hello! I am KhidmatAI. I will help you book ${provider.name}.`
-    : `Assalam-o-Alaikum! Main KhidmatAI hoon. Aap ke liye ${provider.name} ko book karne mein madad karunga.`;
+    ? `Hello! I am Khidmat Ai. I will help you book ${provider.name}.`
+    : `Assalam-o-Alaikum! Main Khidmat Ai hoon. Aap ke liye ${provider.name} ko book karne mein madad karunga.`;
   const initialOptions = language === 'en' ? ['Okay', 'Have a question?'] : ['Theek hai', 'Zaroori sawal?'];
 
   const [messages, setMessages] = useState<Message[]>([
@@ -358,7 +358,7 @@ export default function ConversationalBookingModal({ isOpen, provider, onClose, 
                     <Bot size={20} />
                  </div>
                  <div className="flex-1">
-                    <h3 className="font-black text-gray-900 leading-tight">KhidmatAI Chat Agent</h3>
+                    <h3 className="font-black text-gray-900 leading-tight">Khidmat Ai Chat Agent</h3>
                     <p className="text-[10px] font-bold text-blue-600 uppercase tracking-widest flex items-center gap-1">
                        <Zap size={10} className="fill-blue-600 animate-pulse" /> Antigravity AI Active
                     </p>

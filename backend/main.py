@@ -19,7 +19,7 @@ from slowapi.errors import RateLimitExceeded
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 
-app = FastAPI(title="KhidmatAI Backend", version="0.1")
+app = FastAPI(title="Khidmat Ai Backend", version="0.1")
 
 from fastapi.middleware.cors import CORSMiddleware
 

@@ -1,4 +1,4 @@
-# KhidmatAI — Final Judge Self-Evaluation
+# Khidmat Ai — Final Judge Self-Evaluation
 
 ## 1. Antigravity Integration (20%)
 Evidence:

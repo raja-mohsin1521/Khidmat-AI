@@ -1,4 +1,4 @@
-# KhidmatAI — Submission Summary
+# Khidmat Ai — Submission Summary
 
 ## Submitted by: Khidmat Innovators
 ## Hackathon: AI Seekho Hackathon 2026
@@ -8,7 +8,7 @@
 - Demo Video: [https://youtu.be/placeholder-link](https://youtu.be/placeholder-link)
 - Web Dashboard: [https://khidmatai-web.vercel.app](https://khidmatai-web.vercel.app)
 - Android APK: [https://drive.google.com/file/d/placeholder/view](https://drive.google.com/file/d/placeholder/view)
-- GitHub Repository: [https://github.com/team/khidmatai](https://github.com/team/khidmatai)
+- GitHub Repository: [https://github.com/raja-mohsin1521/Khidmat-AI.git](https://github.com/raja-mohsin1521/Khidmat-AI.git)
 
 ## What we built (one sentence per feature)
 - Voice search in Urdu/Roman Urdu/English via Google STT, allowing illiterate users to find help naturally.

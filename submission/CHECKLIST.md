@@ -1,4 +1,4 @@
-# KhidmatAI Submission Checklist
+# Khidmat Ai Submission Checklist
 
 | criterion | weight | status | evidence location |
 |-----------|--------|--------|-------------------|

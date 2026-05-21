@@ -111,7 +111,7 @@ const BookingScreen = ({ navigation, route }: any) => {
             <View style={styles.guarantee}>
                <Ionicons name="shield-checkmark" size={16} color={COLORS.success} />
                <Text style={[styles.guaranteeText, lang === 'ur' && styles.urduSubtitle]}>
-                 {lang === 'ur' ? 'قیمت کی ضمانت KhidmatAI سے ہے' : 'Price Protected by KhidmatAI'}
+                 {lang === 'ur' ? 'قیمت کی ضمانت Khidmat Ai سے ہے' : 'Price Protected by Khidmat Ai'}
                </Text>
             </View>
           </View>

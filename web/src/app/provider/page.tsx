@@ -77,7 +77,7 @@ export default function ProviderDashboard() {
             <Bot className="text-white" size={18} />
           </div>
           <h1 className="text-xl font-black tracking-tighter text-gray-900">
-            KHIDMAT<span className="text-purple-600">AI</span>
+            KHIDMAT<span className="text-purple-600"> Ai</span>
             <span className="ml-2 text-xs font-normal text-gray-400 tracking-normal">Provider Portal</span>
           </h1>
         </div>

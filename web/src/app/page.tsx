@@ -196,7 +196,7 @@ export default function Dashboard() {
                  <Bot size={20} />
               </div>
               <div>
-                <h2 className="text-sm font-black text-gray-900 uppercase tracking-tighter">KhidmatAI Orchestrator</h2>
+                <h2 className="text-sm font-black text-gray-900 uppercase tracking-tighter">Khidmat Ai Orchestrator</h2>
                 <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">{language === 'en' ? 'Islamabad Node Active' : 'اسلام آباد نوڈ فعال ہے'}</p>
               </div>
             </div>

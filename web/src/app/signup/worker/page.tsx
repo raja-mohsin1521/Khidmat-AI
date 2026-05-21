@@ -210,7 +210,7 @@ export default function WorkerSignup() {
 
                   <label className="flex items-start gap-5 cursor-pointer bg-blue-50/30 p-6 rounded-2xl border border-blue-100 group">
                     <input type="checkbox" className="mt-1.5 w-6 h-6 rounded-lg text-blue-600 border-2 border-blue-200 transition-all group-hover:scale-110" />
-                    <span className="text-sm text-gray-700 font-bold leading-relaxed">I certify that all information provided is accurate and I agree to KhidmatAI's Professional Partner Terms and Conditions.</span>
+                    <span className="text-sm text-gray-700 font-bold leading-relaxed">I certify that all information provided is accurate and I agree to Khidmat Ai's Professional Partner Terms and Conditions.</span>
                   </label>
 
                   <button 

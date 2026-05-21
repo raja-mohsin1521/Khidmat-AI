@@ -1,9 +1,9 @@
-# KhidmatAI Demo Script (Day 5/6 Target)
+# Khidmat Ai Demo Script (Day 5/6 Target)
 
 ## Scene 1: The Ambiguous Request (Mobile App)
-**Visual:** Screen recording of KhidmatAI Mobile App (Home Screen).
+**Visual:** Screen recording of Khidmat Ai Mobile App (Home Screen).
 **Action:** User taps the mic and says (or types), `"0300 G13 AC"`.
-**Narration:** "Traditional apps force users into menus. KhidmatAI understands unstructured, multilingual intent. Here, the user provides just numbers and letters."
+**Narration:** "Traditional apps force users into menus. Khidmat Ai understands unstructured, multilingual intent. Here, the user provides just numbers and letters."
 **Result:** The IntentAgent catches the ambiguity and safely prompts: *"Kya aap G-13 mein AC technician chahte hain?"* The user taps 'Yes'.
 
 ## Scene 2: The Agentic Orchestrator (Web Dashboard)
@@ -14,7 +14,7 @@
 ## Scene 3: The Emergency Escalation (Mobile -> Dashboard)
 **Visual:** Split screen. Mobile App on the left, Admin Dashboard on the right.
 **Action:** User types `"AC WALA ABHI TAK NAHI AAYA MERA PAISA WAPIS KARO"` into the dispute screen.
-**Narration:** "When disputes happen, KhidmatAI doesn't just create a ticket. The DisputeAgent detects anger, classifies it as a critical 'no-show', temporarily pauses the provider's account, and routes the ticket to the top of the human queue instantly."
+**Narration:** "When disputes happen, Khidmat Ai doesn't just create a ticket. The DisputeAgent detects anger, classifies it as a critical 'no-show', temporarily pauses the provider's account, and routes the ticket to the top of the human queue instantly."
 **Result:** Admin dashboard immediately flashes red with the escalated ticket.
 
 ## Scene 4: Scalability & Performance

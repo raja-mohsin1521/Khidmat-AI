@@ -8,7 +8,7 @@ export default function LandingPage() {
       <div className="max-w-5xl mx-auto px-4 py-16 text-center">
         <h1 className="text-5xl font-extrabold mb-4 tracking-tight">
           <span className="text-primary-600 font-urdu mr-4">خدمت AI</span>
-          KhidmatAI
+          Khidmat Ai
         </h1>
         <p className="text-xl text-slate-600 mb-2 font-semibold">
           Agentic Service Marketplace for Pakistan
@@ -46,10 +46,7 @@ export default function LandingPage() {
 
         {/* Screenshot Placeholder */}
         <div className="w-full bg-white rounded-3xl shadow-xl overflow-hidden mb-12 border border-slate-200 aspect-video flex items-center justify-center relative">
-            <div className="absolute inset-0 bg-slate-100 animate-pulse"></div>
-            <p className="text-slate-400 font-medium z-10">[ hero_01_main_dashboard.png ]</p>
-            {/* Note: In a real environment, you would use next/image here */}
-            {/* <img src="/screenshots/web/hero_01_main_dashboard.png" alt="KhidmatAI Dashboard" className="w-full h-full object-cover relative z-20" /> */}
+            <img src="/screenshots/web/hero_01_main_dashboard.png" alt="Khidmat Ai Dashboard" className="w-full h-full object-cover relative z-20" />
         </div>
 
         <hr className="border-slate-200 mb-12" />

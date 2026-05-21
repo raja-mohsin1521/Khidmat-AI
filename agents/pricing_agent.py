@@ -144,7 +144,7 @@ class PricingAgent:
             language = request.get('language', 'en')
             urgency = request.get('urgency', 'medium')
 
-            prompt = f"""You are KhidmatAI's transparent pricing engine. A customer needs {service} service.
+            prompt = f"""You are Khidmat Ai's transparent pricing engine. A customer needs {service} service.
 
 Price breakdown:
 - Arrival fee: PKR {breakdown['arrival_fee']} (calculated by distance)

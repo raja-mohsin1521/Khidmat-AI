@@ -1,5 +1,5 @@
 """
-KhidmatAI Conversational Booking Agent
+Khidmat Ai Conversational Booking Agent
 Powered by Google Gemini — Antigravity Agentic Workflow
 Handles multilingual booking (Urdu, Roman Urdu, English, code-switched)
 """
@@ -19,7 +19,7 @@ pricing_agent = PricingAgent()
 # In-memory session store (works without Firestore)
 _SESSIONS: dict = {}
 
-SYSTEM_INSTRUCTION = """You are the KhidmatAI Chat Agent — a high-reasoning Antigravity AI agent.
+SYSTEM_INSTRUCTION = """You are the Khidmat Ai Chat Agent — a high-reasoning Antigravity AI agent.
 Your role is to guide customers through booking a home service in Pakistan via a premium chat experience.
 You speak Urdu, Roman Urdu, and English — match the customer's language exactly.
 
@@ -176,7 +176,7 @@ class ConversationalBookingAgent:
                 "collected_data": {}, "antigravity_trace": f"Local flow: Confirming with price {suggested_price}"
             },
             {  # 5
-                "next_message": "Booking confirm ho gayi! Shukriya KhidmatAI use karne ka!" if is_ur else "Booking confirmed! Thank you for using KhidmatAI!",
+                "next_message": "Booking confirm ho gayi! Shukriya Khidmat Ai use karne ka!" if is_ur else "Booking confirmed! Thank you for using Khidmat Ai!",
                 "options": [],
                 "current_step": 5, "is_complete": True, "suggested_price": suggested_price,
                 "collected_data": {}, "antigravity_trace": "Local flow: Booking complete"
