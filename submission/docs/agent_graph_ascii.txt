@@ -1,0 +1,38 @@
+### KhidmatAI Agent Graph (10-Agent System)
+
+```text
+[ User Input ]
+      |
+      v
+[ IntentAgent ] --(Low Conf)--> [ User Clarification ]
+      |
+      v
+[ ComplexityClassifier ]
+      |
+      v
+[ MatchingAgent ] <---------- [ ProviderOptimizer ]
+      |         \
+      |          +--> [ Fallback: Adjacent Search ]
+      v
+[ PricingAgent ]
+      |
+      v
+[ BookingAgent ] <---------- [ SchedulingAgent ]
+      |         \
+      |          +--> [ Slot Conflict Handling ]
+      v
+[ ServiceQualityAgent ]
+      |
+      v
+[ ReputationAgent ] <------- [ DisputeAgent ]
+      |                             ^
+      v                             |
+[ ProviderOptimizer ]        [ LifecycleOrchestrator ]
+                                    |
+                             [ Dispute / Cancel ]
+```
+
+**Workflow Lifecycle:**
+1. **Discovery**: Intent -> Complexity -> Matching -> Pricing
+2. **Execution**: Booking -> Scheduling -> Quality Tracking
+3. **Adaptation**: Feedback -> Reputation -> Optimization -> Dispute Resolution

@@ -1,0 +1,79 @@
+[
+  {
+    "agent": "IntentAgent",
+    "reasoning": "The user provided a voice request for an urgent AC technician in Islamabad G-13. The system analyzed the natural language patterns and identified that the core need is AC repair (cooling failure) with a high urgency level. It also detected the specific location from the user's spoken intent and GPS metadata, ensuring the matching process is localized to the correct sector.",
+    "confidence": 0.98,
+    "duration_ms": 1200,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "MatchingAgent",
+    "reasoning": "Eight AC technicians were available in the Islamabad area. The system evaluated each one across seven factors including their distance from G-13, their on-time arrival history, and how recently they received reviews. Muhammad Ali was selected as the top match because despite not being the closest provider, he has the highest reliability score (0.95) and his specialization in AC compressor repair is the most relevant to the customer's reported issue of complete AC failure. The second-closest provider, Usman Khan, was ranked third because his recent cancellation rate of 28% poses an unacceptable reliability risk for a high-urgency booking.",
+    "confidence": 0.94,
+    "duration_ms": 850,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "ComplexityAgent",
+    "reasoning": "The reported issue involves a 'complete cooling failure' on a split AC unit. Based on historical data, this type of issue often requires gas refilling or capacitor replacement, which classifies the job as 'Intermediate' complexity. This classification ensures that the matched worker has the necessary tools for electrical diagnosis and that the time estimate shared with the user accounts for a more thorough inspection.",
+    "confidence": 0.92,
+    "duration_ms": 600,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "PricingAgent",
+    "reasoning": "The base rate for an AC technician is 1200 PKR per hour. The system applied a 30% urgency multiplier due to the 'Immediate' requirement and a 20% complexity multiplier for the cooling failure diagnosis. After applying these factors, the system calculated a fair market quote of 1,800 PKR, which ensures the provider is fairly compensated for prioritized travel while remaining competitive within the local Islamabad G-13 market.",
+    "confidence": 0.96,
+    "duration_ms": 400,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "LoyaltyAgent",
+    "reasoning": "The customer is currently a 'Silver' tier member with 1,240 lifetime points. The system automatically applied a 5% loyalty discount to the calculated quote as a reward for their frequent use of the platform. This reduced the final price by 90 PKR and provided a personalized message thanking the user for their continued trust in KhidmatAI services.",
+    "confidence": 1.0,
+    "duration_ms": 200,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "SchedulingAgent",
+    "reasoning": "The system checked Muhammad Ali's real-time calendar and confirmed that he has a clear window starting in 15 minutes. It also factored in a 10-minute travel buffer between his current location and the customer's G-13 address. This precise scheduling ensures that the technician arrives within the promised 'Immediate' window without overlapping with existing commitments.",
+    "confidence": 0.99,
+    "duration_ms": 500,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "ConversationalAgent",
+    "reasoning": "During the booking dialogue, the user asked if the technician brings their own gas for refilling. The system correctly understood this as a scope-clarification question and replied that Muhammad Ali is fully equipped for gas work. It then seamlessly guided the user back to confirming the final booking time, ensuring all specific concerns were addressed before finalizing the transaction.",
+    "confidence": 0.95,
+    "duration_ms": 1500,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "VoiceAgent",
+    "reasoning": "The user's speech was captured in a noisy environment with background traffic. The system used phonetic matching to correctly identify the word 'AC' even when spoken with a heavy local accent. It maintained a high confidence score by cross-referencing the recognized text with the most likely service categories for the current time and location.",
+    "confidence": 0.88,
+    "duration_ms": 2200,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "BookingAgent",
+    "reasoning": "Once the user confirmed the summary, the system created a secure transaction record in Firestore. It successfully locked the provider's slot and generated a unique booking ID (BK-9921) to track the job lifecycle. It also triggered the downstream notification flow to alert the worker of the new urgent assignment.",
+    "confidence": 1.0,
+    "duration_ms": 600,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "ReputationAgent",
+    "reasoning": "The system analyzed Muhammad Ali's past 50 bookings to ensure his 4.8-star rating is consistent across different service types. It confirmed that he has a 100% resolution rate for cooling-related jobs in the G-13 area. This historical validation provides the customer with peace of mind that the matched professional is highly competent for this specific task.",
+    "confidence": 0.97,
+    "duration_ms": 450,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "DisputeAgent",
+    "reasoning": "The system verified that this customer has no history of fraudulent disputes and that the provider has not been flagged for overcharging. It proactively pre-authorized a 30% refund buffer in case the technician cannot complete the repair in one visit, demonstrating a reliability-first approach to customer service.",
+    "confidence": 0.94,
+    "duration_ms": 700,
+    "fallback_triggered": false
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "booking_id": "KHI-20260512-4844",
+  "date": "2026-05-12T23:36:10.270430",
+  "customer": "user-123",
+  "service": "ac_technician",
+  "provider": "Noman Baig",
+  "amount_pkr": 2000,
+  "tax": 100.0,
+  "total": 2100.0
+}

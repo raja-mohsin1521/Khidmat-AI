@@ -1,0 +1,16 @@
+[
+  {
+    "agent": "IntentAgent",
+    "reasoning": "User asked to 'move my appointment from 2pm to 5pm'. The system identified this as a rescheduling intent for an existing booking.",
+    "confidence": 0.99,
+    "duration_ms": 800,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "SchedulingAgent",
+    "reasoning": "Checked the technician's 5pm slot. It was currently free, but would leave only a 15-minute gap before his next job. The system successfully moved the appointment and updated the customer's timeline.",
+    "confidence": 0.92,
+    "duration_ms": 600,
+    "fallback_triggered": false
+  }
+]

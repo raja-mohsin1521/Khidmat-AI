@@ -1,0 +1,9 @@
+[
+  {
+    "agent": "SchedulingAgent",
+    "reasoning": "Two users attempted to book the same slot for 'Usman Khan' at the exact same millisecond. The system used a Firestore transaction lock to ensure the first request was processed while the second received a 'Slot just taken' error and was offered an alternative time.",
+    "confidence": 1.0,
+    "duration_ms": 1500,
+    "fallback_triggered": false
+  }
+]

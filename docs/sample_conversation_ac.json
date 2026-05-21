@@ -1,0 +1,86 @@
+[
+  {
+    "step": 1,
+    "answer": "Thanda nahi kar raha",
+    "result": {
+      "next_question": {
+        "id": "q2",
+        "text_ur": "Kitne units hain?",
+        "text_en": "How many units?",
+        "input_type": "number",
+        "impacts": [
+          "price",
+          "duration"
+        ],
+        "next": "q3"
+      },
+      "current_price_estimate": 1000,
+      "step_number": "2/5"
+    }
+  },
+  {
+    "step": 2,
+    "answer": "2",
+    "result": {
+      "next_question": {
+        "id": "q3",
+        "text_ur": "Aakhri service kab hui thi?",
+        "text_en": "When was the last service?",
+        "input_type": "text",
+        "impacts": [
+          "complexity"
+        ],
+        "next": "q4"
+      },
+      "current_price_estimate": 1150,
+      "step_number": "3/5"
+    }
+  },
+  {
+    "step": 3,
+    "answer": "Pichle saal",
+    "result": {
+      "next_question": {
+        "id": "q4",
+        "text_ur": "Kab tak techician chahiye?",
+        "text_en": "When do you need the technician?",
+        "input_type": "time",
+        "impacts": [
+          "urgency",
+          "price"
+        ],
+        "next": "q5"
+      },
+      "current_price_estimate": 1150,
+      "step_number": "4/5"
+    }
+  },
+  {
+    "step": 4,
+    "answer": "Kal subah 10 baje",
+    "result": {
+      "next_question": {
+        "id": "q5",
+        "text_ur": "Aapka budget kitna hai?",
+        "text_en": "What is your budget?",
+        "input_type": "number",
+        "impacts": [
+          "price"
+        ],
+        "next": null
+      },
+      "current_price_estimate": 1150,
+      "step_number": "5/5"
+    }
+  },
+  {
+    "step": 5,
+    "answer": "2000",
+    "result": {
+      "ready_to_confirm": true,
+      "summary_ur": "Ac Technician Ki Booking - 5 tafseelat jama kar li hain - Andaza qimat 1150 PKR",
+      "summary_en": "Ac Technician Booking - 5 details collected - Est. 1150 PKR",
+      "final_quote": 1150
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "job_id": "mock_tuning_job_12345",
+  "status": "mocked_for_demo",
+  "message": "Unable to find your project. Please provide a project ID by:\n- Passing a constructor argument\n- Using vertexai.init()\n- Setting project using 'gcloud config set project my-project'\n- Setting a GCP environment variable\n- To create a Google Cloud project, please follow guidance at https://developers.google.com/workspace/guides/create-project"
+}

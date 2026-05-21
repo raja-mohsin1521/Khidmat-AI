@@ -1,0 +1,30 @@
+{
+  "scenario_main": {
+    "voice_input": "AC bilkul kaam nahi kar raha, kal subah G-13 mein technician chahiye, budget zyada nahi hai",
+    "expected_service": "ac_technician",
+    "expected_provider": "Muhammad Ali",
+    "expected_quote": 1530,
+    "expected_slot": "tomorrow 10:00 AM",
+    "booking_id": "KHI-20260514-0001"
+  },
+  "scenario_voice_short": {
+    "voice_input": "AC kharab hai G-13",
+    "triggers_conversation": true,
+    "first_question": "AC mein kya masla hai?"
+  },
+  "scenario_stress_1": {
+    "description": "No provider available",
+    "input": "AC technician chahiye G-13 kal raat 2 baje",
+    "expected_fallback": "adjacent_sector_search"
+  },
+  "scenario_stress_2": {
+    "description": "Provider cancels",
+    "setup": "Book Muhammad Ali then cancel",
+    "expected": "auto_reschedule_to_next_best"
+  },
+  "scenario_dispute": {
+    "description": "Quality complaint after service",
+    "setup": "Complete booking then raise quality_complaint",
+    "expected": "30pct_refund_and_risk_score_update"
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.git
+tests/
+docs/
+*.md
+node_modules/
+web/
+mobile/
+scripts/
+KhidmatAI_Training_Dataset.xlsx
+firestore.rules
+cloudbuild.yaml

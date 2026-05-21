@@ -1,0 +1,540 @@
+[
+  {
+    "test_id": 1,
+    "input_text": "AC kharab hai G-13",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "AC kharab hai G-13",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "AC kharab hai G-13",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:39"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:39.013822",
+        "duration_ms": 0,
+        "input_summary": "AC kharab hai G-13",
+        "reasoning": "Parsed intent for ac_technician. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "ac_technician",
+          "location": "G-13",
+          "urgency": "high",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.98,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.98
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/3f58199b-9e72-4bf7-9236-c634997fab64.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 564,
+        "timestamp": "11:01:40"
+      }
+    ]
+  },
+  {
+    "test_id": 2,
+    "input_text": "Mujhe kal subah plumber chahiye F-7 mein pipe leak hai",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "Mujhe kal subah plumber chahiye F-7 mein pipe leak hai",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "Mujhe kal subah plumber chahiye F-7 mein pipe leak hai",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:40"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:40.832661",
+        "duration_ms": 0,
+        "input_summary": "Mujhe kal subah plumber chahiye F-7 mein pipe leak hai",
+        "reasoning": "Parsed intent for plumber. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "plumber",
+          "location": "F-7",
+          "urgency": "medium",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.95,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.95
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/bc9efb32-f3dd-4fbd-b614-43377ab0c1f8.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 623,
+        "timestamp": "11:01:42"
+      }
+    ]
+  },
+  {
+    "test_id": 3,
+    "input_text": "Electrician needed urgently in I-8",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "Electrician needed urgently in I-8",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "Electrician needed urgently in I-8",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:42"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:42.432741",
+        "duration_ms": 0,
+        "input_summary": "Electrician needed urgently in I-8",
+        "reasoning": "Parsed intent for electrician. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "electrician",
+          "location": "I-8",
+          "urgency": "high",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.96,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.96
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/6c8cf34d-9537-478f-8cd3-044df6958356.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 564,
+        "timestamp": "11:01:44"
+      }
+    ]
+  },
+  {
+    "test_id": 4,
+    "input_text": "koi bhejo",
+    "status": "clarification_needed",
+    "model_used": "mock-v2-stable",
+    "transcript": "koi bhejo",
+    "spoken_response": null,
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "koi bhejo",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:44"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:44.033623",
+        "duration_ms": 0,
+        "input_summary": "koi bhejo",
+        "reasoning": "Parsed intent for None. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": null,
+          "location": null,
+          "urgency": "medium",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.3,
+          "clarification_needed": true,
+          "clarification_question": "Aap ko kis kaam ke liye banda chahiye?",
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.3
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Low confidence input or missing service type, asking for clarification.",
+        "output": {
+          "audio_url": "/static/tts/905292ca-a4a6-4275-9ea3-29634cdd44d6.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aap ko kis kaam ke liye banda chahiye?",
+          "language": "ur"
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:44"
+      }
+    ]
+  },
+  {
+    "test_id": 5,
+    "input_text": "AC bilkul kaam nahi kar raha budget kam hai G-13 kal subah",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "AC bilkul kaam nahi kar raha budget kam hai G-13 kal subah",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "AC bilkul kaam nahi kar raha budget kam hai G-13 kal subah",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:44"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:44.033665",
+        "duration_ms": 0,
+        "input_summary": "AC bilkul kaam nahi kar raha budget kam hai G-13 kal subah",
+        "reasoning": "Parsed intent for ac_technician. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "ac_technician",
+          "location": "G-13",
+          "urgency": "high",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.98,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.98
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/b5f55a52-34b8-40b0-a157-c7bf13edb16d.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 557,
+        "timestamp": "11:01:45"
+      }
+    ]
+  },
+  {
+    "test_id": 6,
+    "input_text": "Gaaadi start nahi ho rahi mechanic chahiye E-11",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "Gaaadi start nahi ho rahi mechanic chahiye E-11",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "Gaaadi start nahi ho rahi mechanic chahiye E-11",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:45"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:45.582917",
+        "duration_ms": 0,
+        "input_summary": "Gaaadi start nahi ho rahi mechanic chahiye E-11",
+        "reasoning": "Parsed intent for mechanic. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "mechanic",
+          "location": "E-11",
+          "urgency": "high",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.94,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.94
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/b93604c7-7613-48ce-8c75-2f0ce13f03e7.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 572,
+        "timestamp": "11:01:47"
+      }
+    ]
+  },
+  {
+    "test_id": 7,
+    "input_text": "bache ko tutor chahiye maths ke liye F-10",
+    "status": "success",
+    "model_used": "mock-v2-stable",
+    "transcript": "bache ko tutor chahiye maths ke liye F-10",
+    "spoken_response": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "bache ko tutor chahiye maths ke liye F-10",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:47"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:47.156162",
+        "duration_ms": 0,
+        "input_summary": "bache ko tutor chahiye maths ke liye F-10",
+        "reasoning": "Parsed intent for tutor. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "tutor",
+          "location": "F-10",
+          "urgency": "low",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.92,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.92
+      },
+      {
+        "agent": "VoiceAgent",
+        "action": "speak",
+        "input_summary": "4.1 second audio interaction",
+        "reasoning": "Generated natural spoken summary of the match results.",
+        "output": {
+          "audio_url": "/static/tts/e5cef7cf-8b19-4b5e-9abd-194cf1e99525.mp3",
+          "duration_seconds": 4.1,
+          "text_spoken": "Aapka provider match mil gaya hai. Mazeed maloomat ke liye screen dekhein.",
+          "language": "ur"
+        },
+        "duration_ms": 551,
+        "timestamp": "11:01:48"
+      }
+    ]
+  },
+  {
+    "test_id": 8,
+    "input_text": "nurse chahiye ghar par burhay waalid ke liye",
+    "status": "error",
+    "model_used": "mock-v2-stable",
+    "transcript": null,
+    "spoken_response": null,
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "nurse chahiye ghar par burhay waalid ke liye",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:48"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:48.717134",
+        "duration_ms": 0,
+        "input_summary": "nurse chahiye ghar par burhay waalid ke liye",
+        "reasoning": "Parsed intent for nurse_caretaker. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "nurse_caretaker",
+          "location": "G-13",
+          "urgency": "medium",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.91,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.91
+      }
+    ]
+  },
+  {
+    "test_id": 9,
+    "input_text": "safai wala chahiye office ki deep cleaning G-9",
+    "status": "error",
+    "model_used": "mock-v2-stable",
+    "transcript": null,
+    "spoken_response": null,
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "safai wala chahiye office ki deep cleaning G-9",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:48"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:48.717378",
+        "duration_ms": 0,
+        "input_summary": "safai wala chahiye office ki deep cleaning G-9",
+        "reasoning": "Parsed intent for cleaner. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "cleaner",
+          "location": "G-9",
+          "urgency": "medium",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.93,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.93
+      }
+    ]
+  },
+  {
+    "test_id": 10,
+    "input_text": "maali chahiye lawn ke liye weekly",
+    "status": "error",
+    "model_used": "mock-v2-stable",
+    "transcript": null,
+    "spoken_response": null,
+    "trace": [
+      {
+        "agent": "VoiceAgent",
+        "action": "transcribe",
+        "input_summary": "3.5 second audio interaction",
+        "reasoning": "Detected ur-PK with 98% confidence.",
+        "output": {
+          "transcript": "maali chahiye lawn ke liye weekly",
+          "confidence": 0.98,
+          "detected_language": "ur-PK",
+          "duration_seconds": 3.5
+        },
+        "duration_ms": 0,
+        "timestamp": "11:01:48"
+      },
+      {
+        "agent": "IntentAgent",
+        "action": "parse_request",
+        "timestamp": "2026-05-13T11:01:48.717438",
+        "duration_ms": 0,
+        "input_summary": "maali chahiye lawn ke liye weekly",
+        "reasoning": "Parsed intent for gardener. Model used: mock-v2-stable.",
+        "output": {
+          "service_type": "gardener",
+          "location": "G-13",
+          "urgency": "low",
+          "preferred_time": null,
+          "budget_sensitivity": "medium",
+          "confidence_score": 0.9,
+          "clarification_needed": false,
+          "clarification_question": null,
+          "model_used": "mock-v2-stable"
+        },
+        "confidence": 0.9
+      }
+    ]
+  }
+]

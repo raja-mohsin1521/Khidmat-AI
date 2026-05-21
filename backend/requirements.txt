@@ -5,3 +5,6 @@ google-generativeai
 httpx
 python-dotenv
 firebase-admin
+pydantic-settings
+pytest
+slowapi

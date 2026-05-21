@@ -1,0 +1,10 @@
+{
+  "booking_id": "KHI-20260512-6213",
+  "date": "2026-05-12T18:41:42.065549",
+  "customer": "demo_user_123",
+  "service": "ac_technician",
+  "provider": "Usman Sheikh",
+  "amount_pkr": 1697.13,
+  "tax": 84.86,
+  "total": 1781.99
+}

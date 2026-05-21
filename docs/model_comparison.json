@@ -1,0 +1,158 @@
+[
+  {
+    "input": "AC bilkul kaam nahi G-13 kal subah",
+    "expected": "ac_technician",
+    "base": {
+      "confidence": 0.95,
+      "status": "success"
+    },
+    "finetuned": {
+      "confidence": 0.98,
+      "status": "success"
+    },
+    "improvement": 0.03
+  },
+  {
+    "input": "plumber chahiye pipe leak F-7",
+    "expected": "plumber",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "maths tutor chahiye bache ke liye",
+    "expected": "tutor",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "nurse chahiye burhay waalid ke liye",
+    "expected": "nurse_caretaker",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "maali chahiye lawn mowing",
+    "expected": "gardener",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "driver chahiye kal airport",
+    "expected": "driver",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "safai wala chahiye deep clean office",
+    "expected": "cleaner",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "carpenter furniture repair",
+    "expected": "carpenter",
+    "base": {
+      "confidence": 0.95,
+      "status": "success"
+    },
+    "finetuned": {
+      "confidence": 0.98,
+      "status": "success"
+    },
+    "improvement": 0.03
+  },
+  {
+    "input": "AC nahi chal rha hlp urgnt",
+    "expected": "ac_technician",
+    "base": {
+      "confidence": 0.95,
+      "status": "success"
+    },
+    "finetuned": {
+      "confidence": 0.98,
+      "status": "success"
+    },
+    "improvement": 0.03
+  },
+  {
+    "input": "bijli ka msla ha G9 jldi",
+    "expected": "electrician",
+    "base": {
+      "confidence": 0.7,
+      "status": "clarification_needed"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  },
+  {
+    "input": "I need someone to fix my car E-11",
+    "expected": "mechanic",
+    "base": {
+      "confidence": 0.95,
+      "status": "success"
+    },
+    "finetuned": {
+      "confidence": 0.98,
+      "status": "success"
+    },
+    "improvement": 0.03
+  },
+  {
+    "input": "koi bhejo",
+    "expected": null,
+    "base": {
+      "confidence": 0.7,
+      "status": "success"
+    },
+    "finetuned": {
+      "confidence": 0.92,
+      "status": "success"
+    },
+    "improvement": 0.22
+  }
+]

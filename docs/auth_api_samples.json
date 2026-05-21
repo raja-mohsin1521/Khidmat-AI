@@ -1,0 +1,64 @@
+{
+  "POST /auth/register-customer": {
+    "request": {
+      "uid": "cust_123",
+      "name": "Mohsin Khan",
+      "phone": "03001234567",
+      "email": "mohsin@example.com",
+      "language_preference": "ur"
+    },
+    "response": {
+      "status": "success",
+      "message": "Customer registered successfully"
+    }
+  },
+  "POST /auth/register-worker": {
+    "request": {
+      "uid": "work_456",
+      "name": "Ahmed Ali",
+      "phone": "03112233445",
+      "service_category": "Electrician",
+      "sub_specializations": ["AC repair", "Wiring"],
+      "sector": "G-11",
+      "lat": 33.6844,
+      "lng": 73.0479,
+      "hourly_rate_pkr": 1000,
+      "experience_years": 5,
+      "certifications": ["SafeTech"],
+      "cnic_last4": "1234"
+    },
+    "response": {
+      "status": "success",
+      "message": "Worker registered. Please wait for verification."
+    }
+  },
+  "GET /auth/me": {
+    "response": {
+      "role": "customer",
+      "profile": {
+        "uid": "cust_123",
+        "name": "Mohsin Khan",
+        "phone": "03001234567",
+        "role": "customer",
+        "loyalty_tier": "bronze",
+        "created_at": "2026-05-13T10:00:00Z"
+      }
+    }
+  },
+  "PATCH /auth/profile": {
+    "request": {
+      "name": "Mohsin K.",
+      "language_preference": "en"
+    },
+    "response": {
+      "status": "success",
+      "updated_fields": ["name", "language_preference"]
+    }
+  },
+  "POST /auth/verify-worker/{uid}": {
+    "response": {
+      "status": "success",
+      "message": "Worker work_456 verified"
+    }
+  }
+}

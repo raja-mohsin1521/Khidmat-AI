@@ -1,0 +1,16 @@
+[
+  {
+    "agent": "IntentAgent",
+    "reasoning": "User requested an 'Underwater Welder' in Islamabad. This is an extremely niche service that is not currently covered by our 15 standard worker categories. The system correctly identified the mismatch.",
+    "confidence": 0.95,
+    "duration_ms": 1000,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "MatchingAgent",
+    "reasoning": "The system searched the provider database and found zero matches for 'Underwater Welder'. It expanded the search radius to 50km but still returned no results. The system prepared to trigger the 'No Provider' fallback flow.",
+    "confidence": 1.0,
+    "duration_ms": 400,
+    "fallback_triggered": true
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "test_case_id": 1,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1250,
+      "budget_alternative": 938,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 0,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1250,
+        "total": 1250
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors.",
+      "surge_active": false,
+      "surge_reason": null,
+      "valid_until": "2026-05-13T18:46:02.161841"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 2,
+    "inputs": {
+      "req": {
+        "urgency": "high",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1450,
+      "budget_alternative": 1088,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 200,
+        "complexity_charge": 0,
+        "surge_charge": 0,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1450,
+        "total": 1450
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors.",
+      "surge_active": false,
+      "surge_reason": null,
+      "valid_until": "2026-05-13T18:46:02.161871"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 3,
+    "inputs": {
+      "req": {
+        "urgency": "medium",
+        "job_complexity": "complex",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1600,
+      "budget_alternative": 1200,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 100,
+        "complexity_charge": 250,
+        "surge_charge": 0,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1600,
+        "total": 1600
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors.",
+      "surge_active": false,
+      "surge_reason": null,
+      "valid_until": "2026-05-13T18:46:02.161881"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 4,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 10,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1400,
+      "budget_alternative": 1050,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 150,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1400,
+        "total": 1400
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors. A surge multiplier of 15% was applied due to Peak hours (9AM-11AM or 5PM-7PM).",
+      "surge_active": true,
+      "surge_reason": "Peak hours (9AM-11AM or 5PM-7PM)",
+      "valid_until": "2026-05-13T18:46:02.161893"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 5,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": true,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1350,
+      "budget_alternative": 1012,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 100,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1350,
+        "total": 1350
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors. A surge multiplier of 10% was applied due to Weekend surcharge.",
+      "surge_active": true,
+      "surge_reason": "Weekend surcharge",
+      "valid_until": "2026-05-13T18:46:02.161900"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 6,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.9,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1450,
+      "budget_alternative": 1088,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 200,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1450,
+        "total": 1450
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors. A surge multiplier of 20% was applied due to High demand in sector Unknown (>80% booked).",
+      "surge_active": true,
+      "surge_reason": "High demand in sector Unknown (>80% booked)",
+      "valid_until": "2026-05-13T18:46:02.161906"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 7,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 18,
+      "weekend": true,
+      "util": 0.9,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1450,
+      "budget_alternative": 1088,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 200,
+        "demand_adjustment": 0,
+        "loyalty_discount": 0,
+        "subtotal": 1450,
+        "total": 1450
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors. A surge multiplier of 20% was applied due to High demand in sector Unknown (>80% booked).",
+      "surge_active": true,
+      "surge_reason": "High demand in sector Unknown (>80% booked)",
+      "valid_until": "2026-05-13T18:46:02.161911"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 8,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "high"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 0
+    },
+    "output": {
+      "standard_quote": 1300,
+      "budget_alternative": 975,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 0,
+        "demand_adjustment": 50,
+        "loyalty_discount": 0,
+        "subtotal": 1300,
+        "total": 1300
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors.",
+      "surge_active": false,
+      "surge_reason": null,
+      "valid_until": "2026-05-13T18:46:02.161915"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 9,
+    "inputs": {
+      "req": {
+        "urgency": "low",
+        "job_complexity": "basic",
+        "demand_level": "low"
+      },
+      "hour": 14,
+      "weekend": false,
+      "util": 0.5,
+      "loyalty": 5
+    },
+    "output": {
+      "standard_quote": 1150,
+      "budget_alternative": 862,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 0,
+        "complexity_charge": 0,
+        "surge_charge": 0,
+        "demand_adjustment": 0,
+        "loyalty_discount": 100,
+        "subtotal": 1250,
+        "total": 1150
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors.",
+      "surge_active": false,
+      "surge_reason": null,
+      "valid_until": "2026-05-13T18:46:02.161920"
+    },
+    "passed": true
+  },
+  {
+    "test_case_id": 10,
+    "inputs": {
+      "req": {
+        "urgency": "high",
+        "job_complexity": "complex",
+        "demand_level": "high"
+      },
+      "hour": 18,
+      "weekend": true,
+      "util": 0.9,
+      "loyalty": 3
+    },
+    "output": {
+      "standard_quote": 1850,
+      "budget_alternative": 1388,
+      "currency": "PKR",
+      "breakdown": {
+        "base_rate": 1000,
+        "distance_cost": 250,
+        "urgency_surcharge": 200,
+        "complexity_charge": 250,
+        "surge_charge": 200,
+        "demand_adjustment": 50,
+        "loyalty_discount": 100,
+        "subtotal": 1950,
+        "total": 1850
+      },
+      "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+      "fairness_note": "Rate is based on transparent, real-time factors. A surge multiplier of 20% was applied due to High demand in sector Unknown (>80% booked).",
+      "surge_active": true,
+      "surge_reason": "High demand in sector Unknown (>80% booked)",
+      "valid_until": "2026-05-13T18:46:02.161926"
+    },
+    "passed": true
+  }
+]

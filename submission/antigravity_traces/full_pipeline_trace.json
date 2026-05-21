@@ -1,0 +1,159 @@
+[
+  {
+    "agent": "IntentAgent",
+    "action": "parse_multilingual_request",
+    "timestamp": "2026-05-12T18:41:40.774630",
+    "duration_ms": 0,
+    "input_summary": "AC bilkul kaam nahi kar raha, kal subah G-13 mein ...",
+    "reasoning": "Detected intent for ac_technician in G-13. Confidence: 0.95.",
+    "confidence": 0.95,
+    "output": {
+      "service_type": "ac_technician",
+      "location": "G-13",
+      "urgency": "high",
+      "preferred_time": "tomorrow morning",
+      "budget_sensitivity": "high",
+      "confidence_score": 0.95,
+      "clarification_needed": false,
+      "clarification_question": null
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "MatchingAgent",
+    "action": "rank_providers",
+    "timestamp": "2026-05-12T18:41:42.051593",
+    "duration_ms": 1276,
+    "input_summary": "Service: ac_technician, Lat: 33.6844, Lng: 73.0479",
+    "reasoning": "Evaluated 50 providers. Selected top 3 based on composite scoring (weights: rating 25%, reliability 20%, distance 15%).",
+    "confidence": 0.92,
+    "output": [
+      "Usman Sheikh",
+      "Kashif Iqbal",
+      "Mohammad Haris"
+    ],
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "PricingAgent",
+    "action": "generate_dynamic_quote",
+    "timestamp": "2026-05-12T18:41:42.051673",
+    "duration_ms": 0,
+    "input_summary": "Provider: Usman Sheikh, Urgency: high",
+    "reasoning": "Calculated PKR 2262.84 including high surcharge and distance adjustments.",
+    "confidence": 1.0,
+    "output": {
+      "standard_quote": 2262.84,
+      "budget_alternative": 1697.13,
+      "full_breakdown": {
+        "base_rate": 1200,
+        "distance_cost": 653.5,
+        "urgency_surcharge": 240.0,
+        "complexity_surcharge": 0,
+        "surge_pricing": 169.34,
+        "loyalty_discount": 0
+      },
+      "fairness_note": "Our pricing is transparent and based on market rates, travel distance, and immediate availability requirements. A minor demand-based adjustment has been applied for peak hours."
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "SchedulingAgent",
+    "action": "find_available_slot",
+    "timestamp": "2026-05-12T18:41:42.065083",
+    "duration_ms": 13,
+    "input_summary": "Checking slot 2026-05-13T10:00:00.051692 for 7d08fe4b-e85c-4a65-b873-70bfb082412e",
+    "reasoning": "Detected double-booking conflict. Suggested alternatives.",
+    "confidence": 1.0,
+    "output": {
+      "status": "conflict",
+      "reason": "Double-booking risk (\u00b1120 min buffer violated)",
+      "suggested_slots": [
+        "2026-05-13T13:00:00.051692",
+        "2026-05-13T16:00:00.051692",
+        "2026-05-13T19:00:00.051692"
+      ]
+    },
+    "fallback_triggered": true,
+    "fallback_reason": "Slot conflict"
+  },
+  {
+    "agent": "BookingAgent",
+    "action": "confirm_booking",
+    "timestamp": "2026-05-12T18:41:42.065759",
+    "duration_ms": 0,
+    "input_summary": "Booking ac_technician with Usman Sheikh at 2026-05-13T10:00:00.051692",
+    "reasoning": "Persisted booking KHI-20260512-6213 and generated receipt for PKR 1697.13.",
+    "confidence": 1.0,
+    "output": {
+      "booking_id": "KHI-20260512-6213",
+      "provider_id": "7d08fe4b-e85c-4a65-b873-70bfb082412e",
+      "provider_name": "Usman Sheikh",
+      "user_id": "demo_user_123",
+      "slot": "2026-05-13T10:00:00.051692",
+      "service_type": "ac_technician",
+      "quote": 1697.13,
+      "status": "confirmed",
+      "timestamp": "2026-05-12T18:41:42.065182"
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "ServiceQualityAgent",
+    "action": "simulate_en_route",
+    "timestamp": "2026-05-12T18:41:42.066160",
+    "duration_ms": 0,
+    "input_summary": "Simulating tracking for booking KHI-20260512-6213",
+    "reasoning": "Generated 6 sequential GPS checkpoints from provider dispatch to completion.",
+    "confidence": 1.0,
+    "output": {
+      "tracking_file": "data/tracking\\KHI-20260512-6213.json",
+      "final_status": "completed"
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "ServiceQualityAgent",
+    "action": "generate_checklist",
+    "timestamp": "2026-05-12T18:41:42.066171",
+    "duration_ms": 0,
+    "input_summary": "Generate checklist for ac_technician",
+    "reasoning": "Matched ac_technician to its specific 4-point quality assurance checklist.",
+    "confidence": 0.98,
+    "output": {
+      "checklist": [
+        "Filter cleaned",
+        "Gas pressure checked",
+        "Thermostat tested",
+        "Drainage cleared"
+      ]
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  },
+  {
+    "agent": "ServiceQualityAgent",
+    "action": "request_feedback",
+    "timestamp": "2026-05-12T18:41:42.066176",
+    "duration_ms": 0,
+    "input_summary": "Create feedback payload for KHI-20260512-6213",
+    "reasoning": "Constructed multi-dimensional rating schema including photo evidence flag for dispute resolution context.",
+    "confidence": 1.0,
+    "output": {
+      "booking_id": "KHI-20260512-6213",
+      "overall_rating": null,
+      "quality_rating": null,
+      "punctuality_rating": null,
+      "would_recommend": null,
+      "review_text": "",
+      "photo_evidence_placeholder": true
+    },
+    "fallback_triggered": false,
+    "fallback_reason": null
+  }
+]

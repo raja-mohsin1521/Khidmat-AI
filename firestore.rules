@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Customers can only read/write their own profile
+    match /users/{uid} {
+      allow read, write: if request.auth.uid == uid;
+    }
+
+    // Workers can read/write their own profile
+    match /workers/{uid} {
+      allow read, write: if request.auth.uid == uid;
+      // Anyone authenticated can read worker public fields
+      allow read: if request.auth != null;
+    }
+
+    // Bookings: customer or assigned worker can read. Customer creates.
+    match /bookings/{bookingId} {
+      allow create: if request.auth != null;
+      allow read, update: if request.auth.uid == resource.data.customer_uid
+                          || request.auth.uid == resource.data.worker_uid;
+    }
+
+    // Conversations: only the customer who started it
+    match /conversations/{sessionId} {
+      allow read, write: if request.auth.uid == resource.data.customer_uid;
+    }
+
+    // Chat rooms: only the two parties in the booking
+    match /chat_rooms/{bookingId} {
+      allow read, write: if request.auth.uid == resource.data.customer_uid
+                         || request.auth.uid == resource.data.worker_uid;
+    }
+
+    // Disputes: customer creates, both parties read
+    match /disputes/{disputeId} {
+      allow create: if request.auth != null;
+      allow read: if request.auth.uid == resource.data.customer_uid
+                  || request.auth.uid == resource.data.worker_uid;
+    }
+  }
+}

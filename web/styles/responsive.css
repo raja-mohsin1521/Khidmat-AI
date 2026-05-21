@@ -1,0 +1,300 @@
+/* ============================================
+   KHIDMATAI RESPONSIVE SYSTEM
+   Mobile-first breakpoints
+   ============================================ */
+
+/* ── Breakpoints:
+   xs:  < 480px   (small phones)
+   sm:  480–767px (large phones)
+   md:  768–1023px (tablets)
+   lg:  1024–1279px (small laptops)
+   xl:  1280–1535px (laptops)
+   2xl: 1536px+ (desktops)
+── */
+
+/* ─────────────────────────────────────────────
+   TABLET (768px and below)
+   ───────────────────────────────────────────── */
+@media (max-width: 1024px) {
+
+  :root {
+    --panel-left-width: 320px;
+    --sidebar-width: 260px;
+  }
+
+  .dashboard-layout {
+    grid-template-columns: var(--panel-left-width) 1fr;
+    grid-template-rows: 1fr auto;
+  }
+
+  .panel-right {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 320px;
+    border-left: none;
+    border-top: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+    z-index: var(--z-overlay);
+    transform: translateY(calc(100% - 48px));
+    transition: var(--transition-normal);
+  }
+
+  .panel-right.expanded { transform: translateY(0); }
+
+  .panel-right-handle {
+    width: 40px; height: 4px;
+    background: rgba(255,255,255,0.20);
+    border-radius: var(--radius-full);
+    margin: var(--space-2) auto;
+    cursor: pointer;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   MOBILE (767px and below)
+   ───────────────────────────────────────────── */
+@media (max-width: 767px) {
+
+  :root {
+    --header-height: 56px;
+  }
+
+  /* Single column layout */
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  /* Left panel becomes top panel */
+  .panel-left {
+    border-right: none;
+    border-bottom: 1px solid var(--gray-200);
+    max-height: 45vh;
+  }
+
+  /* Map goes below */
+  .panel-map {
+    height: 55vw;
+    min-height: 280px;
+    order: 2;
+  }
+
+  /* Trace panel: full-screen drawer */
+  .panel-right {
+    position: fixed;
+    inset: 0;
+    transform: translateX(100%);
+    height: 100vh;
+    border: none;
+    border-radius: 0;
+    z-index: var(--z-modal);
+    transition: transform 0.35s cubic-bezier(0.32,0.72,0,1);
+  }
+
+  .panel-right.open { transform: translateX(0); }
+
+  /* Header adjustments */
+  .app-header { padding: 0 var(--space-4); }
+  .app-header-actions .btn-text { display: none; }
+
+  /* Search bar */
+  .input-voice {
+    font-size: var(--text-base);
+    padding: var(--space-3) 3rem var(--space-3) var(--space-4);
+  }
+
+  /* Provider cards: full width */
+  .provider-card { border-radius: var(--radius-lg); }
+  .provider-card::after { font-size: 9px; padding: 2px 6px; }
+
+  /* Score bars: compact labels */
+  .score-bar-row { grid-template-columns: 90px 1fr 36px; }
+
+  /* Modals: full screen on mobile */
+  .modal-overlay { padding: 0; align-items: flex-end; }
+  .modal {
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+    max-height: 92vh;
+    max-width: 100%;
+  }
+
+  /* Toast: full width */
+  .toast {
+    left: var(--space-4);
+    right: var(--space-4);
+    bottom: var(--space-4);
+    max-width: none;
+  }
+
+  /* Category chips: compact */
+  .chip-category { padding: var(--space-1) var(--space-2); font-size: var(--text-xs); }
+
+  /* Buttons: full width on mobile forms */
+  .btn-mobile-full { width: 100%; }
+
+  /* Price card */
+  .price-total { font-size: var(--text-2xl); }
+
+  /* Typography scale down */
+  h1 { font-size: var(--text-2xl); }
+  h2 { font-size: var(--text-xl); }
+  h3 { font-size: var(--text-lg); }
+
+  /* Trace viewer on mobile */
+  .trace-viewer { border-radius: 0; }
+
+  /* Grid helpers */
+  .grid-2-mobile { grid-template-columns: repeat(2, 1fr) !important; }
+  .grid-1-mobile { grid-template-columns: 1fr !important; }
+
+  /* Category grid */
+  .category-grid-15 {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  /* Worker signup category picker */
+  .category-picker-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  /* OTP boxes */
+  .otp-input-box { width: 44px !important; height: 52px !important; font-size: var(--text-xl) !important; }
+
+  /* Admin table → cards */
+  .admin-table { display: none; }
+  .admin-cards { display: flex !important; flex-direction: column; gap: var(--space-3); }
+
+  /* Bottom nav for mobile */
+  .bottom-nav {
+    display: flex !important;
+    position: fixed;
+    bottom: 0;
+    left: 0; right: 0;
+    height: 60px;
+    background: white;
+    border-top: 1px solid var(--gray-200);
+    z-index: 1000;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.08);
+  }
+
+  body { padding-bottom: 60px; }
+}
+
+/* ─────────────────────────────────────────────
+   SMALL PHONES (479px and below)
+   ───────────────────────────────────────────── */
+@media (max-width: 479px) {
+
+  :root { --header-height: 52px; }
+
+  .app-header { padding: 0 var(--space-3); }
+  .panel-left-header { padding: var(--space-3); }
+  .panel-left-body { padding: var(--space-2); }
+
+  .provider-card { padding: var(--space-3); }
+  .modal-body { padding: var(--space-4); }
+  .modal-header { padding: var(--space-4); }
+
+  .category-grid-15 {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .otp-input-box { width: 38px !important; height: 46px !important; }
+
+  .price-total { font-size: var(--text-xl); }
+}
+
+/* ─────────────────────────────────────────────
+   DESKTOP ENHANCEMENTS (1280px and above)
+   ───────────────────────────────────────────── */
+@media (min-width: 1280px) {
+
+  :root {
+    --panel-left-width: 400px;
+    --sidebar-width: 320px;
+  }
+
+  .panel-left-body { padding: var(--space-4); gap: var(--space-3); }
+
+  .provider-card { padding: var(--space-5); }
+
+  .trace-reasoning { font-size: var(--text-xs); }
+
+  .category-grid-15 {
+    grid-template-columns: repeat(5, 1fr) !important;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   LARGE DESKTOPS (1536px and above)
+   ───────────────────────────────────────────── */
+@media (min-width: 1536px) {
+
+  :root {
+    --panel-left-width: 440px;
+    --sidebar-width: 360px;
+  }
+
+  .trace-entry-header { padding: var(--space-3) var(--space-4); }
+  .trace-reasoning    { font-size: var(--text-sm); }
+}
+
+/* ─────────────────────────────────────────────
+   BOTTOM NAV (hidden on desktop)
+   ───────────────────────────────────────────── */
+.bottom-nav { display: none; }
+
+.bottom-nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 10px;
+  font-weight: var(--font-medium);
+  color: var(--gray-400);
+  cursor: pointer;
+  transition: var(--transition-fast);
+  padding: var(--space-1);
+  text-decoration: none;
+}
+
+.bottom-nav-item.active { color: var(--brand-primary); }
+
+.bottom-nav-item svg { width: 22px; height: 22px; }
+
+/* ─────────────────────────────────────────────
+   DARK MODE OVERRIDES
+   ───────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  [data-theme='auto'] {
+    --gray-50:  #0F172A;
+    --gray-100: #1E293B;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   PRINT
+   ───────────────────────────────────────────── */
+@media print {
+  .app-header, .panel-right, .bottom-nav, .btn { display: none !important; }
+  .dashboard-layout { display: block; }
+  .panel-left { border: none; max-height: none; }
+  .card { box-shadow: none; border: 1px solid #ccc; }
+}
+
+/* ─────────────────────────────────────────────
+   REDUCED MOTION
+   ───────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

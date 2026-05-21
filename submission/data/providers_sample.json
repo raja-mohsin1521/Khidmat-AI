@@ -1,0 +1,511 @@
+[
+  {
+    "id": "0f43774b-74e7-41e1-b111-afb64d6a3054",
+    "name": "Junaid Bhatti",
+    "service_type": "general",
+    "location": "G-9",
+    "lat": 33.7413,
+    "lng": 73.0524,
+    "rating": 4.7,
+    "review_count": 58,
+    "review_recency_days": 5,
+    "on_time_score": 0.8,
+    "cancellation_rate": 0.04,
+    "hourly_rate_pkr": 900,
+    "specializations": [
+      "Carpentry",
+      "Painting",
+      "Gardening"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 4,
+    "risk_score": 0.19,
+    "years_experience": 20,
+    "certifications": [
+      "Professional Excellence Award"
+    ],
+    "job_complexity": [
+      "complex",
+      "intermediate"
+    ],
+    "distance_km": 2.2,
+    "languages_spoken": [
+      "Urdu",
+      "Sindhi"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "Bahria Town",
+      "F-7"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 25,
+    "total_jobs_completed": 102,
+    "dispute_count": 0,
+    "last_active": "2026-05-07"
+  },
+  {
+    "id": "0a3323f8-d93e-44ba-8ffa-6b3fca45fc28",
+    "name": "Ahsan Choudry",
+    "service_type": "tutor",
+    "location": "G-11",
+    "lat": 33.6516,
+    "lng": 72.9823,
+    "rating": 4.6,
+    "review_count": 27,
+    "review_recency_days": 6,
+    "on_time_score": 0.98,
+    "cancellation_rate": 0.05,
+    "hourly_rate_pkr": 800,
+    "specializations": [
+      "Chemistry",
+      "Computer Science"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 5,
+    "risk_score": 0.17,
+    "years_experience": 5,
+    "certifications": [
+      "Diploma in Engineering"
+    ],
+    "job_complexity": [
+      "basic",
+      "intermediate"
+    ],
+    "distance_km": 7.4,
+    "languages_spoken": [
+      "Urdu",
+      "English",
+      "Punjabi"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "G-11",
+      "G-6"
+    ],
+    "peak_availability": "evening",
+    "response_time_mins": 10,
+    "total_jobs_completed": 346,
+    "dispute_count": 4,
+    "last_active": "2026-05-10"
+  },
+  {
+    "id": "b5e8b0ba-1450-455a-9803-986ff651ea26",
+    "name": "Zubair Ahmed",
+    "service_type": "general",
+    "location": "G-11",
+    "lat": 33.6829,
+    "lng": 73.0409,
+    "rating": 4.5,
+    "review_count": 21,
+    "review_recency_days": 1,
+    "on_time_score": 0.84,
+    "cancellation_rate": 0.09,
+    "hourly_rate_pkr": 900,
+    "specializations": [
+      "Painting",
+      "Home Cleaning"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 2,
+    "risk_score": 0.14,
+    "years_experience": 2,
+    "certifications": [
+      "Diploma in Engineering",
+      "Brand Authorized"
+    ],
+    "job_complexity": [
+      "basic",
+      "complex"
+    ],
+    "distance_km": 1.9,
+    "languages_spoken": [
+      "Urdu"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "E-7",
+      "I-10"
+    ],
+    "peak_availability": "evening",
+    "response_time_mins": 30,
+    "total_jobs_completed": 500,
+    "dispute_count": 1,
+    "last_active": "2026-05-11"
+  },
+  {
+    "id": "48b6add9-d495-43bc-b4d2-e147b4008b0f",
+    "name": "Rizwan Qureshi",
+    "service_type": "plumber",
+    "location": "H-13",
+    "lat": 33.6399,
+    "lng": 72.9528,
+    "rating": 4.7,
+    "review_count": 132,
+    "review_recency_days": 5,
+    "on_time_score": 0.94,
+    "cancellation_rate": 0.15,
+    "hourly_rate_pkr": 1000,
+    "specializations": [
+      "Pipe Installation",
+      "Water Tank Fitting"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 1,
+    "risk_score": 0.03,
+    "years_experience": 4,
+    "certifications": [
+      "Brand Authorized",
+      "Diploma in Engineering"
+    ],
+    "job_complexity": [
+      "complex",
+      "intermediate",
+      "basic"
+    ],
+    "distance_km": 1.2,
+    "languages_spoken": [
+      "Urdu",
+      "Punjabi"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "I-10",
+      "I-8"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 15,
+    "total_jobs_completed": 425,
+    "dispute_count": 7,
+    "last_active": "2026-05-09"
+  },
+  {
+    "id": "e47dba93-8ee8-4a34-a908-cd3a9d422434",
+    "name": "Hassan Warraich",
+    "service_type": "mechanic",
+    "location": "G-6",
+    "lat": 33.6763,
+    "lng": 73.1742,
+    "rating": 4.2,
+    "review_count": 137,
+    "review_recency_days": 53,
+    "on_time_score": 0.73,
+    "cancellation_rate": 0.08,
+    "hourly_rate_pkr": 1800,
+    "specializations": [
+      "AC Recharge",
+      "Engine Tuning"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 3,
+    "risk_score": 0.02,
+    "years_experience": 19,
+    "certifications": [
+      "Professional Excellence Award"
+    ],
+    "job_complexity": [
+      "complex",
+      "intermediate"
+    ],
+    "distance_km": 4.4,
+    "languages_spoken": [
+      "Urdu",
+      "Punjabi"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "F-10",
+      "H-13",
+      "Bahria Town"
+    ],
+    "peak_availability": "morning",
+    "response_time_mins": 20,
+    "total_jobs_completed": 467,
+    "dispute_count": 4,
+    "last_active": "2026-05-08"
+  },
+  {
+    "id": "c04d5898-5a8e-4ae1-9157-6dbeec83a0c0",
+    "name": "Khalid Javed",
+    "service_type": "tutor",
+    "location": "I-8",
+    "lat": 33.6697,
+    "lng": 73.0566,
+    "rating": 4.3,
+    "review_count": 75,
+    "review_recency_days": 3,
+    "on_time_score": 1.0,
+    "cancellation_rate": 0.04,
+    "hourly_rate_pkr": 1100,
+    "specializations": [
+      "Computer Science",
+      "English"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 2,
+    "risk_score": 0.03,
+    "years_experience": 4,
+    "certifications": [
+      "Brand Authorized"
+    ],
+    "job_complexity": [
+      "intermediate",
+      "basic",
+      "complex"
+    ],
+    "distance_km": 6.1,
+    "languages_spoken": [
+      "Urdu",
+      "Pashto",
+      "English"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "Bani Gala",
+      "G-6"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 25,
+    "total_jobs_completed": 286,
+    "dispute_count": 2,
+    "last_active": "2026-05-12"
+  },
+  {
+    "id": "8c646297-5ca2-4666-9202-fa3fa3f65c1c",
+    "name": "Muhammad Ali",
+    "service_type": "plumber",
+    "location": "DHA",
+    "lat": 33.5725,
+    "lng": 73.1126,
+    "rating": 4.8,
+    "review_count": 180,
+    "review_recency_days": 29,
+    "on_time_score": 0.72,
+    "cancellation_rate": 0.13,
+    "hourly_rate_pkr": 1000,
+    "specializations": [
+      "Leakage Repair"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 1,
+    "risk_score": 0.14,
+    "years_experience": 12,
+    "certifications": [
+      "Diploma in Engineering"
+    ],
+    "job_complexity": [
+      "complex",
+      "intermediate",
+      "basic"
+    ],
+    "distance_km": 1.2,
+    "languages_spoken": [
+      "Urdu",
+      "Pashto",
+      "English"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "H-13",
+      "F-7"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 25,
+    "total_jobs_completed": 258,
+    "dispute_count": 4,
+    "last_active": "2026-05-09"
+  },
+  {
+    "id": "4de3f75a-25fd-4b1d-a070-7487b68097c8",
+    "name": "Shazia Rani",
+    "service_type": "beautician",
+    "location": "DHA",
+    "lat": 33.6397,
+    "lng": 73.1219,
+    "rating": 4.1,
+    "review_count": 172,
+    "review_recency_days": 30,
+    "on_time_score": 0.79,
+    "cancellation_rate": 0.13,
+    "hourly_rate_pkr": 1800,
+    "specializations": [
+      "Facial",
+      "Hair Treatment"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 5,
+    "risk_score": 0.09,
+    "years_experience": 13,
+    "certifications": [],
+    "job_complexity": [
+      "complex",
+      "basic",
+      "intermediate"
+    ],
+    "distance_km": 9.6,
+    "languages_spoken": [
+      "Urdu",
+      "English"
+    ],
+    "gender": "female",
+    "preferred_areas": [
+      "G-13",
+      "Bahria Town",
+      "G-6"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 20,
+    "total_jobs_completed": 345,
+    "dispute_count": 5,
+    "last_active": "2026-05-10"
+  },
+  {
+    "id": "a9e7de0b-3383-4fd4-9998-579f6f2d1e81",
+    "name": "Rashid Anwar",
+    "service_type": "ac_technician",
+    "location": "G-11",
+    "lat": 33.7419,
+    "lng": 72.9458,
+    "rating": 4.9,
+    "review_count": 25,
+    "review_recency_days": 82,
+    "on_time_score": 0.94,
+    "cancellation_rate": 0.06,
+    "hourly_rate_pkr": 1000,
+    "specializations": [
+      "Compressor Repair",
+      "Split AC",
+      "Filter Cleaning"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 4,
+    "risk_score": 0.28,
+    "years_experience": 15,
+    "certifications": [
+      "Govt Certified"
+    ],
+    "job_complexity": [
+      "complex"
+    ],
+    "distance_km": 10.1,
+    "languages_spoken": [
+      "Urdu",
+      "Punjabi"
+    ],
+    "gender": "male",
+    "preferred_areas": [
+      "Bani Gala",
+      "I-10",
+      "G-11",
+      "E-7"
+    ],
+    "peak_availability": "both",
+    "response_time_mins": 10,
+    "total_jobs_completed": 162,
+    "dispute_count": 5,
+    "last_active": "2026-05-11"
+  },
+  {
+    "id": "8b1bc5e4-d99a-4147-8ddc-840b3f7adca1",
+    "name": "Fatima Zahra",
+    "service_type": "general",
+    "location": "I-10",
+    "lat": 33.7433,
+    "lng": 73.1371,
+    "rating": 4.8,
+    "review_count": 235,
+    "review_recency_days": 54,
+    "on_time_score": 0.99,
+    "cancellation_rate": 0.09,
+    "hourly_rate_pkr": 1200,
+    "specializations": [
+      "Pest Control"
+    ],
+    "available_slots": [
+      "09:00",
+      "11:00",
+      "14:00",
+      "16:00",
+      "18:00"
+    ],
+    "capacity": 2,
+    "risk_score": 0.12,
+    "years_experience": 5,
+    "certifications": [],
+    "job_complexity": [
+      "intermediate",
+      "complex"
+    ],
+    "distance_km": 9.0,
+    "languages_spoken": [
+      "Urdu",
+      "Sindhi"
+    ],
+    "gender": "female",
+    "preferred_areas": [
+      "Bani Gala",
+      "G-11",
+      "F-10",
+      "F-7"
+    ],
+    "peak_availability": "evening",
+    "response_time_mins": 25,
+    "total_jobs_completed": 92,
+    "dispute_count": 4,
+    "last_active": "2026-05-10"
+  }
+]

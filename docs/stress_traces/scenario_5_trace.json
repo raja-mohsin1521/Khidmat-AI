@@ -1,0 +1,60 @@
+{
+  "status": "success",
+  "event_type": "dispute_raised",
+  "booking_id": "KHI-TEST-9999",
+  "trace": [
+    {
+      "agent": "DisputeAgent",
+      "action": "raise_dispute",
+      "timestamp": "2026-05-12T23:40:09.546771",
+      "reasoning": "30% courtesy refund offered. Case escalated for human review.",
+      "output": {
+        "dispute_id": "DIS-3DEC3D",
+        "booking_id": "KHI-TEST-9999",
+        "dispute_type": "quality_complaint",
+        "resolution": "30% courtesy refund offered. Case escalated for human review.",
+        "refund_amount": 510.0,
+        "provider_penalty": 0.0,
+        "escalated_to_human": true,
+        "trace": [
+          "Analyzing complaint details..."
+        ]
+      }
+    },
+    {
+      "agent": "ReputationAgent",
+      "action": "update_risk_score",
+      "timestamp": "2026-05-12T23:40:09.555617",
+      "reasoning": "Increased risk score due to active dispute.",
+      "output": {
+        "provider_id": "c19c4e52-785e-4593-b5af-5dee4e2c39b4",
+        "old_score": 4.2,
+        "new_score": 4.19,
+        "score_delta": -0.01,
+        "new_on_time": 0.98,
+        "new_risk_score": 0.45,
+        "reason": "Rating update (+2.0) and dispute/lateness adjustments applied."
+      }
+    },
+    {
+      "agent": "HumanEscalation",
+      "action": "generate_packet",
+      "timestamp": "2026-05-12T23:40:09.555630",
+      "reasoning": "Automated resolution failed. Handing over to human ops.",
+      "output": {
+        "dispute_id": "DIS-3DEC3D",
+        "packet": {
+          "escalation_time": "2026-05-12T23:40:09.555628",
+          "provider_response_placeholder": "Awaiting provider statement...",
+          "evidence_links": [
+            "http://cdn.khidmata.ai/evidence/img_01.jpg"
+          ],
+          "recommended_resolution": "Partial refund (50%) and warning to provider.",
+          "escalation_reason": "Automated resolution threshold exceeded (Quality > 30% value)",
+          "urgency_level": "medium"
+        }
+      }
+    }
+  ],
+  "total_duration_ms": 9
+}

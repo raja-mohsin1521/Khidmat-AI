@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091625548497",
+    "project_id": "khidmatai",
+    "storage_bucket": "khidmatai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091625548497:android:5bdda35dc1ffb8479923f0",
+        "android_client_info": {
+          "package_name": "Khidmat.AI"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9Uh_ppVLNBsCpdgPt55HiQbzzgRQsl0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

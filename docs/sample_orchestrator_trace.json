@@ -1,0 +1,62 @@
+{
+  "status": "success",
+  "intent": {
+    "service_type": "ac_technician",
+    "location": "G-13",
+    "urgency": "high",
+    "preferred_time": "tomorrow morning",
+    "budget_sensitivity": "high",
+    "confidence_score": 0.95,
+    "clarification_needed": false,
+    "clarification_question": null
+  },
+  "providers": [
+    {
+      "rank": 1,
+      "name": "Mohammad Haris",
+      "composite_score": 0.8579,
+      "distance_km": 7.71,
+      "why_chosen": "Mohammad Haris is a top-rated ac_technician nearby with a high reliability score.",
+      "score_breakdown": {
+        "rating": 0.2,
+        "on_time": 0.196,
+        "distance": 0.1269,
+        "availability": 0.15,
+        "specialization": 0.06,
+        "cancellation": 0.095,
+        "price": 0.03
+      }
+    }
+  ],
+  "pricing": {
+    "standard_quote": 1961.05,
+    "budget_alternative": 1470.79,
+    "full_breakdown": {
+      "base_rate": 1200,
+      "distance_cost": 385.5,
+      "urgency_surcharge": 240.0,
+      "surge_pricing": 135.55
+    }
+  },
+  "trace": [
+    {
+      "agent": "IntentAgent",
+      "action": "PARSE_MULTILINGUAL_REQUEST",
+      "reasoning": "Detected intent for ac_technician in G-13. Confidence: 0.95.",
+      "output": { "service_type": "ac_technician", "location": "G-13" }
+    },
+    {
+      "agent": "MatchingAgent",
+      "action": "RANK_PROVIDERS",
+      "reasoning": "Evaluated 50 providers. Selected top 3 based on composite scoring (weights: rating 25%, reliability 20%, distance 15%).",
+      "output": ["Mohammad Haris", "Kashif Iqbal", "Usman Sheikh"]
+    },
+    {
+      "agent": "PricingAgent",
+      "action": "GENERATE_DYNAMIC_QUOTE",
+      "reasoning": "Calculated PKR 1961.05 including high surcharge and distance adjustments.",
+      "output": { "standard_quote": 1961.05 }
+    }
+  ],
+  "total_duration_ms": 1423
+}

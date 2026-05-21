@@ -1,0 +1,459 @@
+{
+  "test_date": "2026-05-13T06:14:23Z",
+  "total": 50,
+  "passed": 49,
+  "failed": 1,
+  "pass_rate": "98.0%",
+  "results": [
+    {
+      "input": "I need an AC technician tomorrow morning in G-13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "Mujhe kal subah G-13 mein AC technician chahiye",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "kal subah AC wala chahiye G-13 mein",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "AC bilkul kaam nahi kar raha, kal subah G-13 mein technician chahiye, budget zyada nahi",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "AC toot gya hia plzz koi send kro G13 urgnt",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "mujhe plumber chahiye kal",
+      "expected_service": "plumber",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "bijli ka kaam hai",
+      "expected_service": "electrician",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Ghar mein paani ka masla hai, pipe leak ho rahi hai, F-7 mein hoon, aaj shaam tak chahiye, budget 2000 se kam",
+      "expected_service": "plumber",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "need someone for home service asap",
+      "expected_service": null,
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "PASS"
+    },
+    {
+      "input": "what is the weather today",
+      "expected_service": null,
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "PASS"
+    },
+    {
+      "input": "AC theek karo yaar, G-13 ch haan main",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "AC",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "0300 G13 AC",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": true,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "FAIL"
+    },
+    {
+      "input": "Janab, mujhe G-13 mein AC ki service darkar hai kal subah",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "AC 3 din se band hai!!! koi nahi aata!!! G-13!!!",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "ammi ne kaha AC kharabi hai g13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "ay see bilkul kaaam nahin kar raha jee thirteen mein",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Office mein 5 ACs ki annual maintenance G-9 commercial area",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "URGENT AC DOWN SERVER ROOM G-9 DATA CENTER",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "AC نہیں چل رہا G-13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "Carpenter chahiye almari theek karne ke liye G-13 mein",
+      "expected_service": "carpenter",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Ghar ki safai karwani hai deep cleaning",
+      "expected_service": "cleaner",
+      "got_service": "cleaner",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.93,
+      "status": "PASS"
+    },
+    {
+      "input": "Patient ke liye nurse chahiye night shift mein",
+      "expected_service": "nurse_caretaker",
+      "got_service": "nurse_caretaker",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.91,
+      "status": "PASS"
+    },
+    {
+      "input": "Maali chahiye garden ki katayi ke liye",
+      "expected_service": "gardener",
+      "got_service": "gardener",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.9,
+      "status": "PASS"
+    },
+    {
+      "input": "Gaadi ke liye driver chahiye Islamabad se Lahore",
+      "expected_service": "driver",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Deewar pe paint karwana hai",
+      "expected_service": "painter",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Fridge kharab hai kaam nahi kar raha",
+      "expected_service": "appliance_repair",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Guard chahiye ghar ki security ke liye",
+      "expected_service": "security_guard",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Tiles lagwani hain bathroom mein",
+      "expected_service": "mason_mistri",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Wood work karwana hai kitchen cabinets ka",
+      "expected_service": "carpenter",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Sofa cleaning service chahiye",
+      "expected_service": "cleaner",
+      "got_service": "cleaner",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.93,
+      "status": "PASS"
+    },
+    {
+      "input": "Elderly care ke liye caretaker darkar hai",
+      "expected_service": "nurse_caretaker",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Lawn mowing and landscaping needed",
+      "expected_service": "gardener",
+      "got_service": "gardener",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.9,
+      "status": "PASS"
+    },
+    {
+      "input": "Airport pickup ke liye driver chahiye",
+      "expected_service": "driver",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "Washing machine repair service",
+      "expected_service": "appliance_repair",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "umm AC kharab hai G-13 mein chahiye",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "aaa matlab plumber chahiye F-7",
+      "expected_service": "plumber",
+      "got_service": "plumber",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "jee thirteen mein ay see wala chahiye",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "eff seven mein bijli ka masla",
+      "expected_service": "electrician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "AC AC kharab hai G-13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "kal subah... G-13... AC wala...",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "bhai sun mujhe ek AC technician chahiye G-13 mein kal tak",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.98,
+      "status": "PASS"
+    },
+    {
+      "input": "yaar gaadi band ho gayi E-11 mein please koi mechanic bhejo",
+      "expected_service": "mechanic",
+      "got_service": "mechanic",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.94,
+      "status": "PASS"
+    },
+    {
+      "input": "nurse nurse chahiye hospital se release hua hoon",
+      "expected_service": "nurse_caretaker",
+      "got_service": "nurse_caretaker",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.91,
+      "status": "PASS"
+    },
+    {
+      "input": "driver driver driver chahiye airport pickup kal subah",
+      "expected_service": "driver",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "safai safai karo ghar ki G-9 deep clean",
+      "expected_service": "cleaner",
+      "got_service": "cleaner",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.93,
+      "status": "PASS"
+    },
+    {
+      "input": "maali chahiye lawn lawn ka kaam",
+      "expected_service": "gardener",
+      "got_service": "gardener",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.9,
+      "status": "PASS"
+    },
+    {
+      "input": "carpenter carpenter furniture toot gaya",
+      "expected_service": "carpenter",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "painter chahiye kamra paint karna hai",
+      "expected_service": "painter",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    },
+    {
+      "input": "security guard chahiye event ke liye kal",
+      "expected_service": "security_guard",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FALLBACK"
+    }
+  ]
+}

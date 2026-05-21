@@ -1,0 +1,40 @@
+:root {
+  /* Brand colors */
+  --khidmat-blue: #378ADD;
+  --khidmat-green: #1D9E75;
+  --khidmat-purple: #7F77DD;
+
+  /* Category colors (one per service) */
+  --cat-ac: #378ADD;
+  --cat-plumber: #1D9E75;
+  --cat-electrician: #BA7517;
+  --cat-mechanic: #D85A30;
+  --cat-tutor: #7F77DD;
+  --cat-beautician: #D4537E;
+  --cat-carpenter: #7D4E24;
+  --cat-painter: #639922;
+  --cat-appliance: #5F6368;
+  --cat-security: #3C3C3C;
+  --cat-gardener: #2E7D32;
+  --cat-driver: #C62828;
+  --cat-nurse: #E24B4A;
+  --cat-mason: #8D6E63;
+  --cat-cleaner: #0288D1;
+
+  /* Typography */
+  --font-urdu: 'Noto Nastaliq Urdu', serif;
+  --font-latin: 'Inter', sans-serif;
+
+  /* Spacing, radius, shadow */
+  --radius-card: 12px;
+  --shadow-card: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+body {
+  font-family: var(--font-latin);
+}
+
+.urdu-text {
+  font-family: var(--font-urdu);
+}

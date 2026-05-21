@@ -1,0 +1,138 @@
+openapi: 3.0.0
+info:
+  title: KhidmatAI API
+  version: 1.0.0
+  description: Agentic service marketplace for Pakistan's informal economy.
+
+paths:
+  /request:
+    post:
+      summary: Natural language service request
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  example: "I need an AC technician for repair in Gulshan-e-Iqbal."
+                user_id:
+                  type: string
+      responses:
+        '200':
+          description: Request processed by IntentAgent
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  intent:
+                    type: string
+                  requirements:
+                    type: object
+
+  /providers:
+    get:
+      summary: Ranked provider list with scores
+      parameters:
+        - name: service_type
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: location
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of matched providers
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                    name:
+                      type: string
+                    score:
+                      type: number
+                    distance:
+                      type: string
+
+  /book:
+    post:
+      summary: Confirm booking
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                provider_id:
+                  type: string
+                user_id:
+                  type: string
+                time_slot:
+                  type: string
+      responses:
+        '201':
+          description: Booking confirmed
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  booking_id:
+                    type: string
+                  status:
+                    type: string
+
+  /feedback:
+    post:
+      summary: Submit rating
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                booking_id:
+                  type: string
+                rating:
+                  type: integer
+                  minimum: 1
+                  maximum: 5
+                comment:
+                  type: string
+      responses:
+        '200':
+          description: Feedback submitted
+
+  /dispute:
+    post:
+      summary: Raise dispute
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                booking_id:
+                  type: string
+                reason:
+                  type: string
+                description:
+                  type: string
+      responses:
+        '200':
+          description: Dispute raised

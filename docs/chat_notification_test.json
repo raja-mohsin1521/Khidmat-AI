@@ -1,0 +1,84 @@
+{
+  "chat_flow": [
+    {
+      "message_id": "8e71051d-050e-4a3f-a5a9-58307a4e72d8",
+      "booking_id": "BKG-123",
+      "sender_uid": "cust123",
+      "sender_role": "customer",
+      "content": "Bhai kab tak pohonchein ge?",
+      "translated_content": "Brother, when will you arrive?",
+      "original_language": "roman_ur",
+      "timestamp": "SERVER_TIMESTAMP",
+      "read": false,
+      "translation_badge": true
+    },
+    {
+      "action": "unread_count_check",
+      "worker_unread": 1
+    },
+    {
+      "message_id": "1abbeff9-d97b-415e-99de-b7cf066ad5e0",
+      "booking_id": "BKG-123",
+      "sender_uid": "work123",
+      "sender_role": "worker",
+      "content": "I will be there in 15 minutes",
+      "translated_content": "15 minute mein pohonch jaunga",
+      "original_language": "en",
+      "timestamp": "SERVER_TIMESTAMP",
+      "read": false,
+      "translation_badge": true
+    },
+    {
+      "action": "unread_count_check",
+      "customer_unread": 1
+    }
+  ],
+  "notifications": [
+    {
+      "title": "New message from User",
+      "body": "Brother, when will you arrive?",
+      "data": {
+        "type": "new_message",
+        "booking_id": "BKG-123"
+      },
+      "token": "mock-fcm-token"
+    },
+    {
+      "title": "New message from User",
+      "body": "15 minute mein pohonch jaunga",
+      "data": {
+        "type": "new_message",
+        "booking_id": "BKG-123"
+      },
+      "token": "mock-fcm-token"
+    },
+    {
+      "title": "Booking Confirmed \u2014 Ali Raza",
+      "body": "Your booking is confirmed for 10:00 AM",
+      "data": {
+        "type": "booking_confirmed",
+        "booking_id": "BKG-123"
+      },
+      "token": "mock-fcm-token"
+    },
+    {
+      "title": "Ali Raza is on the way",
+      "body": "Arriving in approximately 15 minutes",
+      "data": {
+        "type": "worker_en_route",
+        "booking_id": "BKG-123",
+        "eta_minutes": "15"
+      },
+      "token": "mock-fcm-token"
+    },
+    {
+      "title": "Dispute Resolved",
+      "body": "Refund of PKR 500 has been processed",
+      "data": {
+        "type": "dispute_resolved",
+        "booking_id": "BKG-123"
+      },
+      "token": "mock-fcm-token"
+    }
+  ]
+}

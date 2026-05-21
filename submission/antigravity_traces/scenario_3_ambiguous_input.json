@@ -1,0 +1,16 @@
+[
+  {
+    "agent": "IntentAgent",
+    "reasoning": "User said 'Kuch kharab hai' (Something is broken). This input is too vague to map to a service category. The system identified the ambiguity.",
+    "confidence": 0.45,
+    "duration_ms": 900,
+    "fallback_triggered": false
+  },
+  {
+    "agent": "ConversationalAgent",
+    "reasoning": "Since the intent was ambiguous, the system proactively asked a clarifying question: 'Ghar mein kaunsi cheez kharab hai? (Bijli, Pani, ya AC?)'. This successfully narrowed down the intent to 'Electrician'.",
+    "confidence": 0.98,
+    "duration_ms": 1200,
+    "fallback_triggered": true
+  }
+]

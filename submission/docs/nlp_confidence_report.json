@@ -1,0 +1,189 @@
+{
+  "test_date": "2026-05-12T13:58:46Z",
+  "total": 20,
+  "passed": 9,
+  "failed": 11,
+  "pass_rate": "45.0%",
+  "results": [
+    {
+      "input": "I need an AC technician tomorrow morning in G-13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "Mujhe kal subah G-13 mein AC technician chahiye",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "kal subah AC wala chahiye G-13 mein",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "AC bilkul kaam nahi kar raha, kal subah G-13 mein technician chahiye, budget zyada nahi",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "AC toot gya hia plzz koi send kro G13 urgnt",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "mujhe plumber chahiye kal",
+      "expected_service": "plumber",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "bijli ka kaam hai",
+      "expected_service": "electrician",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "Ghar mein paani ka masla hai, pipe leak ho rahi hai, F-7 mein hoon, aaj shaam tak chahiye, budget 2000 se kam",
+      "expected_service": "plumber",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "need someone for home service asap",
+      "expected_service": null,
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "PASS"
+    },
+    {
+      "input": "what is the weather today",
+      "expected_service": null,
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "AC theek karo yaar, G-13 ch haan main",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "AC",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "0300 G13 AC",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": true,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "Janab, mujhe G-13 mein AC ki service darkar hai kal subah",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "AC 3 din se band hai!!! koi nahi aata!!! G-13!!!",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    },
+    {
+      "input": "ammi ne kaha AC kharabi hai g13",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "ay see bilkul kaaam nahin kar raha jee thirteen mein",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "Office mein 5 ACs ki annual maintenance G-9 commercial area",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "URGENT AC DOWN SERVER ROOM G-9 DATA CENTER",
+      "expected_service": "ac_technician",
+      "got_service": null,
+      "expected_clarification": false,
+      "got_clarification": true,
+      "confidence": 0.0,
+      "status": "FAIL"
+    },
+    {
+      "input": "AC نہیں چل رہا G-13",
+      "expected_service": "ac_technician",
+      "got_service": "ac_technician",
+      "expected_clarification": false,
+      "got_clarification": false,
+      "confidence": 0.95,
+      "status": "PASS"
+    }
+  ]
+}

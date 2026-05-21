@@ -1,0 +1,77 @@
+{
+  "scenario": "Final Booking State",
+  "input": "AC bilkul kaam nahi kar raha, kal subah G-13 mein technician chahiye",
+  "traces": [
+    {
+      "agent": "IntentAgent",
+      "action": "parse_request",
+      "confidence": 0.91,
+      "reasoning": "Detected AC repair request in G-13 with high urgency.",
+      "fallback_triggered": false,
+      "duration_ms": 820,
+      "timestamp": "2026-05-12T19:30:00.000Z",
+      "output": {
+        "service_type": "ac_technician",
+        "location": "G-13",
+        "urgency": "high"
+      }
+    },
+    {
+      "agent": "MatchingAgent",
+      "action": "rank_providers",
+      "confidence": 0.95,
+      "reasoning": "Found 3 matching providers. Provider 1 has highest reliability score.",
+      "fallback_triggered": false,
+      "duration_ms": 310,
+      "timestamp": "2026-05-12T19:30:02.000Z",
+      "output": {
+        "selected_provider": "p1"
+      }
+    },
+    {
+      "agent": "PricingAgent",
+      "action": "generate_quote",
+      "confidence": 0.99,
+      "reasoning": "Generated PKR 1,530 quote (base 1400 + complexity/urgency multiplier).",
+      "fallback_triggered": false,
+      "duration_ms": 150,
+      "timestamp": "2026-05-12T19:30:04.000Z",
+      "output": {
+        "final_price": 1530
+      }
+    }
+  ],
+  "providers": [
+    {
+      "id": "p1",
+      "name": "Ali Raza",
+      "service_type": "ac_technician",
+      "location": "G-13",
+      "rating": 4.8,
+      "review_count": 210,
+      "on_time_score": 0.95,
+      "years_experience": 12,
+      "hourly_rate_pkr": 1400,
+      "is_booked": true,
+      "specializations": ["General Maintenance"],
+      "certifications": ["Professional Excellence"],
+      "why_chosen": "Highest reliability and matches requested sector.",
+      "score_breakdown": {
+        "rating": 0.24,
+        "on_time": 0.19,
+        "distance": 0.15,
+        "availability": 0.05,
+        "specialization": 0.10,
+        "cancellation": 0.09,
+        "price": 0.04
+      }
+    }
+  ],
+  "pricing": {
+    "base_price": 1400,
+    "final_price": 1530,
+    "currency": "PKR",
+    "surge_multiplier": 1.1,
+    "urgency_markup": 130
+  }
+}

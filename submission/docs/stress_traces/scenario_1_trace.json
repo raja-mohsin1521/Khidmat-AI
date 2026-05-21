@@ -1,0 +1,347 @@
+{
+  "status": "success",
+  "service_type": "ac_technician",
+  "location": "G-13",
+  "urgency": "high",
+  "confidence_score": 0.95,
+  "providers": [
+    {
+      "id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+      "name": "Noman Baig",
+      "service_type": "ac_technician",
+      "location": "F-10",
+      "lat": 33.7066,
+      "lng": 73.0869,
+      "rating": 4.7,
+      "review_count": 222,
+      "review_recency_days": 42,
+      "on_time_score": 0.94,
+      "cancellation_rate": 0.32,
+      "hourly_rate_pkr": 1200,
+      "specializations": [
+        "Split AC",
+        "Filter Cleaning",
+        "AC Installation"
+      ],
+      "available_slots": [
+        "09:00",
+        "11:00",
+        "14:00",
+        "16:00",
+        "18:00"
+      ],
+      "capacity": 2,
+      "risk_score": 0.02,
+      "years_experience": 7,
+      "certifications": [
+        "Professional Excellence Award"
+      ],
+      "job_complexity": [
+        "intermediate",
+        "complex"
+      ],
+      "distance_km": 4.37,
+      "languages_spoken": [
+        "Urdu",
+        "English"
+      ],
+      "gender": "male",
+      "preferred_areas": [
+        "H-13",
+        "G-11",
+        "Bahria Town",
+        "G-6"
+      ],
+      "peak_availability": "both",
+      "response_time_mins": 25,
+      "total_jobs_completed": 470,
+      "dispute_count": 6,
+      "last_active": "2026-05-11",
+      "composite_score": 0.8579,
+      "score_breakdown": {
+        "rating": 0.235,
+        "on_time": 0.188,
+        "distance": 0.1369,
+        "availability": 0.15,
+        "specialization": 0.06,
+        "cancellation": 0.068,
+        "price": 0.03
+      },
+      "rank": 1,
+      "why_chosen": "Noman Baig is a top-rated ac_technician nearby with a high reliability score.",
+      "pricing": {
+        "standard_quote": 1658,
+        "budget_alternative": 1244,
+        "currency": "PKR",
+        "breakdown": {
+          "base_rate": 1200,
+          "distance_cost": 218,
+          "urgency_surcharge": 240,
+          "complexity_charge": 0,
+          "surge_charge": 0,
+          "demand_adjustment": 0,
+          "loyalty_discount": 0,
+          "subtotal": 1658,
+          "total": 1658
+        },
+        "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+        "fairness_note": "Rate is based on transparent, real-time factors.",
+        "surge_active": false,
+        "surge_reason": null,
+        "valid_until": "2026-05-13T23:39:55.818675"
+      }
+    },
+    {
+      "id": "be5e1118-68a4-4a63-8b25-54c5ea60b21d",
+      "name": "Omer Siddiqui",
+      "service_type": "ac_technician",
+      "location": "G-11",
+      "lat": 33.7147,
+      "lng": 72.9912,
+      "rating": 4.5,
+      "review_count": 134,
+      "review_recency_days": 48,
+      "on_time_score": 0.9,
+      "cancellation_rate": 0.36,
+      "hourly_rate_pkr": 1500,
+      "specializations": [
+        "Compressor Repair",
+        "Gas Refilling",
+        "Split AC"
+      ],
+      "available_slots": [
+        "09:00",
+        "11:00",
+        "14:00",
+        "16:00",
+        "18:00"
+      ],
+      "capacity": 3,
+      "risk_score": 0.03,
+      "years_experience": 3,
+      "certifications": [],
+      "job_complexity": [
+        "complex"
+      ],
+      "distance_km": 6.23,
+      "languages_spoken": [
+        "Urdu",
+        "English"
+      ],
+      "gender": "male",
+      "preferred_areas": [
+        "I-10",
+        "E-7",
+        "I-8"
+      ],
+      "peak_availability": "morning",
+      "response_time_mins": 15,
+      "total_jobs_completed": 436,
+      "dispute_count": 3,
+      "last_active": "2026-05-11",
+      "composite_score": 0.8203,
+      "score_breakdown": {
+        "rating": 0.225,
+        "on_time": 0.18,
+        "distance": 0.1313,
+        "availability": 0.15,
+        "specialization": 0.06,
+        "cancellation": 0.064,
+        "price": 0.025
+      },
+      "rank": 2,
+      "why_chosen": "Omer Siddiqui is a top-rated ac_technician nearby with a high reliability score.",
+      "pricing": {
+        "standard_quote": 2112,
+        "budget_alternative": 1584,
+        "currency": "PKR",
+        "breakdown": {
+          "base_rate": 1500,
+          "distance_cost": 312,
+          "urgency_surcharge": 300,
+          "complexity_charge": 0,
+          "surge_charge": 0,
+          "demand_adjustment": 0,
+          "loyalty_discount": 0,
+          "subtotal": 2112,
+          "total": 2112
+        },
+        "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+        "fairness_note": "Rate is based on transparent, real-time factors.",
+        "surge_active": false,
+        "surge_reason": null,
+        "valid_until": "2026-05-13T23:39:55.818694"
+      }
+    },
+    {
+      "id": "2e012188-cb87-4dc0-88c7-391a4421b6b5",
+      "name": "Zainab Malik",
+      "service_type": "ac_technician",
+      "location": "Bani Gala",
+      "lat": 33.6616,
+      "lng": 73.0584,
+      "rating": 4.3,
+      "review_count": 190,
+      "review_recency_days": 22,
+      "on_time_score": 0.81,
+      "cancellation_rate": 0.08,
+      "hourly_rate_pkr": 1500,
+      "specializations": [
+        "AC Installation",
+        "Gas Refilling"
+      ],
+      "available_slots": [
+        "09:00",
+        "11:00",
+        "14:00",
+        "16:00",
+        "18:00"
+      ],
+      "capacity": 5,
+      "risk_score": 0.03,
+      "years_experience": 16,
+      "certifications": [],
+      "job_complexity": [
+        "basic",
+        "intermediate",
+        "complex"
+      ],
+      "distance_km": 2.72,
+      "languages_spoken": [
+        "Urdu",
+        "English",
+        "Punjabi"
+      ],
+      "gender": "female",
+      "preferred_areas": [
+        "F-7",
+        "I-8",
+        "Bani Gala",
+        "F-10"
+      ],
+      "peak_availability": "evening",
+      "response_time_mins": 10,
+      "total_jobs_completed": 379,
+      "dispute_count": 8,
+      "last_active": "2026-05-05",
+      "composite_score": 0.8109,
+      "score_breakdown": {
+        "rating": 0.215,
+        "on_time": 0.162,
+        "distance": 0.1419,
+        "availability": 0.15,
+        "specialization": 0.04,
+        "cancellation": 0.092,
+        "price": 0.025
+      },
+      "rank": 3,
+      "why_chosen": "Zainab Malik is a top-rated ac_technician nearby with a high reliability score.",
+      "pricing": {
+        "standard_quote": 1936,
+        "budget_alternative": 1452,
+        "currency": "PKR",
+        "breakdown": {
+          "base_rate": 1500,
+          "distance_cost": 136,
+          "urgency_surcharge": 300,
+          "complexity_charge": 0,
+          "surge_charge": 0,
+          "demand_adjustment": 0,
+          "loyalty_discount": 0,
+          "subtotal": 1936,
+          "total": 1936
+        },
+        "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+        "fairness_note": "Rate is based on transparent, real-time factors.",
+        "surge_active": false,
+        "surge_reason": null,
+        "valid_until": "2026-05-13T23:39:55.818702"
+      }
+    }
+  ],
+  "pricing": {
+    "standard_quote": 1658,
+    "budget_alternative": 1244,
+    "currency": "PKR",
+    "breakdown": {
+      "base_rate": 1200,
+      "distance_cost": 218,
+      "urgency_surcharge": 240,
+      "complexity_charge": 0,
+      "surge_charge": 0,
+      "demand_adjustment": 0,
+      "loyalty_discount": 0,
+      "subtotal": 1658,
+      "total": 1658
+    },
+    "budget_alternative_note": "Basic diagnostic only, no parts replacement",
+    "fairness_note": "Rate is based on transparent, real-time factors.",
+    "surge_active": false,
+    "surge_reason": null,
+    "valid_until": "2026-05-13T23:39:55.818675"
+  },
+  "standard_quote": 1658,
+  "budget_alternative": 1244,
+  "breakdown": {
+    "base_rate": 1200,
+    "distance_cost": 218,
+    "urgency_surcharge": 240,
+    "complexity_charge": 0,
+    "surge_charge": 0,
+    "demand_adjustment": 0,
+    "loyalty_discount": 0,
+    "subtotal": 1658,
+    "total": 1658
+  },
+  "booking_id": "KHI-20260512-4344",
+  "intent": {
+    "service_type": "ac_technician",
+    "location": "G-13",
+    "urgency": "high",
+    "preferred_time": "tomorrow morning",
+    "budget_sensitivity": "high",
+    "confidence_score": 0.95,
+    "clarification_needed": false,
+    "clarification_question": null
+  },
+  "trace": [
+    {
+      "agent": "IntentAgent",
+      "action": "parse_multilingual_request",
+      "timestamp": "2026-05-12T23:39:54.508347",
+      "duration_ms": 0,
+      "input_summary": "AC technician in G-13 tomorrow at 6 AM...",
+      "reasoning": "Detected intent for ac_technician in G-13. Confidence: 0.95.",
+      "confidence": 0.95,
+      "output": {
+        "service_type": "ac_technician",
+        "location": "G-13",
+        "urgency": "high",
+        "preferred_time": "tomorrow morning",
+        "budget_sensitivity": "high",
+        "confidence_score": 0.95,
+        "clarification_needed": false,
+        "clarification_question": null
+      },
+      "fallback_triggered": false,
+      "fallback_reason": null
+    },
+    {
+      "agent": "MatchingAgent",
+      "action": "rank_providers",
+      "timestamp": "2026-05-12T23:39:55.818638",
+      "duration_ms": 1310,
+      "input_summary": "Service: ac_technician, Lat: 33.6844, Lng: 73.0479",
+      "reasoning": "Evaluated 120 providers. Selected top 3 based on composite scoring (weights: rating 25%, reliability 20%, distance 15%).",
+      "confidence": 0.92,
+      "output": [
+        "Noman Baig",
+        "Omer Siddiqui",
+        "Zainab Malik"
+      ],
+      "fallback_triggered": false,
+      "fallback_reason": null
+    }
+  ],
+  "total_duration_ms": 1310
+}

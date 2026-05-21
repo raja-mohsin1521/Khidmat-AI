@@ -1,0 +1,27 @@
+{
+  "status": "clarification_needed",
+  "question": "Sorry, I couldn't understand that. Could you please rephrase?",
+  "trace": [
+    {
+      "agent": "IntentAgent",
+      "action": "parse_multilingual_request",
+      "timestamp": "2026-05-12T23:40:03.231877",
+      "duration_ms": 321,
+      "input_summary": "koi bhejo G13...",
+      "reasoning": "Detected intent for None in None. Confidence: 0.0.",
+      "confidence": 0.0,
+      "output": {
+        "service_type": null,
+        "location": null,
+        "urgency": "medium",
+        "preferred_time": null,
+        "budget_sensitivity": "medium",
+        "confidence_score": 0.0,
+        "clarification_needed": true,
+        "clarification_question": "Sorry, I couldn't understand that. Could you please rephrase?"
+      },
+      "fallback_triggered": false,
+      "fallback_reason": null
+    }
+  ]
+}

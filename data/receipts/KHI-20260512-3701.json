@@ -1,0 +1,10 @@
+{
+  "booking_id": "KHI-20260512-3701",
+  "date": "2026-05-12T20:31:22.427381",
+  "customer": "test_user",
+  "service": "ac_technician",
+  "provider": "Muhammad Ali",
+  "amount_pkr": 1500.0,
+  "tax": 75.0,
+  "total": 1575.0
+}

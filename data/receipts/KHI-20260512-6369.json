@@ -1,0 +1,10 @@
+{
+  "booking_id": "KHI-20260512-6369",
+  "date": "2026-05-12T17:36:05.059609",
+  "customer": "user_456",
+  "service": "ac_technician",
+  "provider": "Kashif Iqbal",
+  "amount_pkr": 1969.63,
+  "tax": 98.48,
+  "total": 2068.11
+}

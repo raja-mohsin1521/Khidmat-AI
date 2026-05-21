@@ -1,0 +1,11 @@
+{
+  "service_type": "ac_technician",
+  "location": "G-13",
+  "urgency": "high",
+  "preferred_time": "tomorrow morning",
+  "budget_sensitivity": "high",
+  "confidence_score": 0.95,
+  "clarification_needed": false,
+  "clarification_question": null,
+  "reasoning_trace": "Detected 'AC' and 'technician' -> ac_technician. Detected 'G-13' -> location. Detected 'kal subah' -> preferred_time=tomorrow morning. Detected 'urgency' indicators -> urgency=high."
+}

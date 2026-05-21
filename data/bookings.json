@@ -1,0 +1,136 @@
+[
+  {
+    "booking_id": "KHI-20260512-5410",
+    "provider_id": "ed4693f5-3eb6-47a9-875a-048f749aca44",
+    "provider_name": "Mohammad Haris",
+    "user_id": "user_123",
+    "slot": "2026-05-13T10:00:00",
+    "service_type": "ac_technician",
+    "quote": 1969.63,
+    "status": "cancelled",
+    "timestamp": "2026-05-12T17:36:05.042333",
+    "cancellation_reason": "Family emergency"
+  },
+  {
+    "booking_id": "KHI-20260512-6369",
+    "provider_id": "9e0de53a-b7ef-463f-87ec-f084b5ecde16",
+    "provider_name": "Kashif Iqbal",
+    "user_id": "user_456",
+    "slot": "2026-05-13T10:30:00",
+    "service_type": "ac_technician",
+    "quote": 1969.63,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T17:36:05.058746"
+  },
+  {
+    "booking_id": "KHI-20260512-6473",
+    "provider_id": "9e0de53a-b7ef-463f-87ec-f084b5ecde16",
+    "provider_name": "Kashif Iqbal",
+    "user_id": "user_123",
+    "slot": "2026-05-13T10:00:00",
+    "service_type": "ac_technician",
+    "quote": 1953.45,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T17:36:06.073729"
+  },
+  {
+    "booking_id": "KHI-20260512-2135",
+    "provider_id": "7d08fe4b-e85c-4a65-b873-70bfb082412e",
+    "provider_name": "Usman Sheikh",
+    "user_id": "demo_user_123",
+    "slot": "01:00 PM",
+    "service_type": "ac_technician",
+    "quote": 2245.87,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T18:33:47.731582"
+  },
+  {
+    "booking_id": "KHI-20260512-6213",
+    "provider_id": "7d08fe4b-e85c-4a65-b873-70bfb082412e",
+    "provider_name": "Usman Sheikh",
+    "user_id": "demo_user_123",
+    "slot": "2026-05-13T10:00:00.051692",
+    "service_type": "ac_technician",
+    "quote": 1697.13,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T18:41:42.065182"
+  },
+  {
+    "booking_id": "KHI-20260512-3701",
+    "provider_id": "p1",
+    "provider_name": "Muhammad Ali",
+    "user_id": "test_user",
+    "slot": "10:00 AM",
+    "service_type": "ac_technician",
+    "quote": 1500.0,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T20:31:22.425997"
+  },
+  {
+    "booking_id": "KHI-20260512-6965",
+    "provider_id": "p1",
+    "provider_name": "Muhammad Ali",
+    "user_id": "test_user",
+    "slot": "10:00 AM",
+    "service_type": "ac_technician",
+    "quote": 1500.0,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T20:43:06.510162"
+  },
+  {
+    "booking_id": "KHI-20260512-4844",
+    "provider_id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+    "provider_name": "Noman Baig",
+    "user_id": "user-123",
+    "slot": "tomorrow 10AM",
+    "service_type": "ac_technician",
+    "quote": 2000,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T23:36:10.269944"
+  },
+  {
+    "booking_id": "KHI-20260513-0042",
+    "provider_id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+    "provider_name": "Noman Baig",
+    "user_id": "user-123",
+    "slot": "2026-05-13T10:00:00",
+    "service_type": "ac_technician",
+    "quote": 2000,
+    "status": "cancelled",
+    "timestamp": "2026-05-12T23:36:10.269944",
+    "cancellation_reason": "provider_emergency"
+  },
+  {
+    "booking_id": "KHI-TEST-9999",
+    "provider_id": "c19c4e52-785e-4593-b5af-5dee4e2c39b4",
+    "provider_name": "Zubair Ahmed",
+    "user_id": "test_user",
+    "slot": "2026-05-13T10:00:00",
+    "service_type": "electrician",
+    "quote": 1700,
+    "status": "completed",
+    "timestamp": "2026-05-12T23:36:10.269944"
+  },
+  {
+    "booking_id": "KHI-20260512-3498",
+    "provider_id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+    "provider_name": "Noman Baig",
+    "user_id": "user-123",
+    "slot": "tomorrow 10AM",
+    "service_type": "ac_technician",
+    "quote": 2000,
+    "status": "confirmed",
+    "timestamp": "2026-05-12T23:39:59.860677"
+  },
+  {
+    "booking_id": "KHI-20260513-8374",
+    "provider_id": "p1",
+    "provider_name": "Arsalan Ahmed",
+    "user_id": "user-123",
+    "slot": "Tomorrow 10AM",
+    "service_type": "ac_technician",
+    "quote": 1200,
+    "status": "en_route",
+    "timestamp": "2026-05-13T11:07:18.855036"
+  }
+]

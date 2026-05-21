@@ -1,0 +1,57 @@
+{
+  "status": "success",
+  "event_type": "provider_cancelled",
+  "booking_id": "KHI-20260513-0042",
+  "trace": [
+    {
+      "agent": "SchedulingAgent",
+      "action": "reschedule",
+      "timestamp": "2026-05-12T23:39:58.858580",
+      "duration_ms": 0,
+      "input_summary": "Rescheduling booking KHI-20260513-0042",
+      "reasoning": "Cancelled original booking due to 'provider_emergency'. Triggered replacement flow.",
+      "confidence": 1.0,
+      "output": {
+        "status": "rescheduling_triggered",
+        "original_booking": {
+          "booking_id": "KHI-20260513-0042",
+          "provider_id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+          "provider_name": "Noman Baig",
+          "user_id": "user-123",
+          "slot": "2026-05-13T10:00:00",
+          "service_type": "ac_technician",
+          "quote": 2000,
+          "status": "cancelled",
+          "timestamp": "2026-05-12T23:36:10.269944",
+          "cancellation_reason": "provider_emergency"
+        },
+        "reason": "provider_emergency"
+      },
+      "fallback_triggered": true,
+      "fallback_reason": "Reschedule requested"
+    },
+    {
+      "agent": "BookingAgent",
+      "action": "confirm_booking",
+      "timestamp": "2026-05-12T23:39:59.861457",
+      "duration_ms": 0,
+      "input_summary": "Booking ac_technician with Noman Baig at tomorrow 10AM",
+      "reasoning": "Persisted booking KHI-20260512-3498 and generated receipt for PKR 2000.",
+      "confidence": 1.0,
+      "output": {
+        "booking_id": "KHI-20260512-3498",
+        "provider_id": "efcea2b3-0c40-4920-9e64-4eddef0cafa6",
+        "provider_name": "Noman Baig",
+        "user_id": "user-123",
+        "slot": "tomorrow 10AM",
+        "service_type": "ac_technician",
+        "quote": 2000,
+        "status": "confirmed",
+        "timestamp": "2026-05-12T23:39:59.860677"
+      },
+      "fallback_triggered": false,
+      "fallback_reason": null
+    }
+  ],
+  "total_duration_ms": 1003
+}

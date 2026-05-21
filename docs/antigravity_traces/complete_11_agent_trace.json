@@ -1,0 +1,126 @@
+[
+  {
+    "agent": "VoiceAgent",
+    "action": "transcribe",
+    "timestamp": "2026-05-13T10:00:00Z",
+    "duration_ms": 1205,
+    "reasoning": "Successfully processed incoming audio payload and recognized phonetic Urdu. Detected service category as AC repair based on conversational context.",
+    "output": {
+      "transcript": "AC bilkul kaam nahi kar raha, kal subah G-13 mein technician chahiye.",
+      "confidence": 0.98
+    }
+  },
+  {
+    "agent": "IntentAgent",
+    "action": "parse_request",
+    "timestamp": "2026-05-13T10:00:01Z",
+    "duration_ms": 840,
+    "reasoning": "Extracted intent from the raw transcript using the fine-tuned Gemini model. Identified the requested service type as 'ac_repair' and located the target sector 'G-13'.",
+    "output": {
+      "service_type": "ac_repair",
+      "location": "G-13",
+      "urgency": "medium"
+    }
+  },
+  {
+    "agent": "ComplexityClassifier",
+    "action": "classify_complexity",
+    "timestamp": "2026-05-13T10:00:02Z",
+    "duration_ms": 320,
+    "reasoning": "Analyzed the symptom 'bilkul kaam nahi kar raha' indicating a potential compressor failure or complete gas leak. Categorized the job complexity as 'intermediate' requiring advanced diagnostic tools.",
+    "output": {
+      "complexity": "intermediate"
+    }
+  },
+  {
+    "agent": "MatchingAgent",
+    "action": "match",
+    "timestamp": "2026-05-13T10:00:02Z",
+    "duration_ms": 145,
+    "reasoning": "Scanned 15 available AC technicians in the G-13 radius using a KD-tree spatial search. Selected 'Ali Raza' as the best match due to his high 4.9 rating and proximity of 2.4 km.",
+    "output": [
+      "Ali Raza",
+      "Usman Tariq"
+    ]
+  },
+  {
+    "agent": "LoyaltyAgent",
+    "action": "apply_discount",
+    "timestamp": "2026-05-13T10:00:02Z",
+    "duration_ms": 45,
+    "reasoning": "Customer is Silver tier (750 points). Applying 5% discount to reward their ongoing platform loyalty. This helps increase retention for high-value users.",
+    "output": {
+      "discount_pct": 0.05,
+      "discount_pkr": 77,
+      "tier": "silver"
+    }
+  },
+  {
+    "agent": "PricingAgent",
+    "action": "generate_quote",
+    "timestamp": "2026-05-13T10:00:02Z",
+    "duration_ms": 90,
+    "reasoning": "Calculated base rate of 1200 PKR and added a complexity surcharge of 10% for the intermediate job. Applied the 5% LoyaltyAgent discount (77 PKR) to arrive at the final total.",
+    "output": {
+      "standard_quote": 1463,
+      "surge_active": false
+    }
+  },
+  {
+    "agent": "SchedulingAgent",
+    "action": "check_availability",
+    "timestamp": "2026-05-13T10:00:02Z",
+    "duration_ms": 65,
+    "reasoning": "Cross-referenced the chosen provider's live calendar for 'kal subah' (tomorrow morning). Confirmed an open 10:00 AM slot and temporarily locked it to prevent double booking.",
+    "output": {
+      "available_slots": [
+        "2026-05-14T10:00:00Z",
+        "2026-05-14T11:30:00Z"
+      ]
+    }
+  },
+  {
+    "agent": "BookingAgent",
+    "action": "confirm_booking",
+    "timestamp": "2026-05-13T10:00:03Z",
+    "duration_ms": 310,
+    "reasoning": "Finalized the transaction in Firestore and dispatched push notifications to both the customer and worker. The booking state is now officially 'confirmed' and awaiting fulfillment.",
+    "output": {
+      "booking_id": "BKG-9942",
+      "status": "confirmed"
+    }
+  },
+  {
+    "agent": "ServiceQualityAgent",
+    "action": "simulate_en_route",
+    "timestamp": "2026-05-14T09:45:00Z",
+    "duration_ms": 110,
+    "reasoning": "Worker initiated travel to the customer location. Started the background tracking simulation to stream RTDB updates every 8 seconds, ensuring live ETA visibility.",
+    "output": {
+      "status": "en_route",
+      "eta_minutes": 15
+    }
+  },
+  {
+    "agent": "ReputationAgent",
+    "action": "update_rating",
+    "timestamp": "2026-05-14T11:15:00Z",
+    "duration_ms": 150,
+    "reasoning": "Job completed successfully. Customer submitted a 5-star rating with positive feedback. The worker's moving average score has been recalculated and their profile updated.",
+    "output": {
+      "new_rating": 4.92,
+      "reviews_count": 43
+    }
+  },
+  {
+    "agent": "DisputeAgent",
+    "action": "standby_monitoring",
+    "timestamp": "2026-05-14T11:15:01Z",
+    "duration_ms": 20,
+    "reasoning": "No dispute was raised during or after the service window. The transaction is fully cleared and the worker's payout is unlocked for settlement.",
+    "output": {
+      "dispute_status": "none",
+      "payout_cleared": true
+    }
+  }
+]
