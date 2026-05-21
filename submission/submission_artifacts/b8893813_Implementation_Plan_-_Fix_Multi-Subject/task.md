@@ -1,0 +1,9 @@
+- [x] Fix timetable clash detection logic in `timetable.py`
+- [x] Implement random slot distribution in timetable generator
+- [x] Grant Faculty group read access to Registration models
+- [x] Fix `NameError` in `faculty.py` user creation logic
+- [x] Implement Group Inheritance for Faculty
+- [x] Remove the unnecessary global read rules for registration models.
+- [x] Update `@http.route` in `portal_faculty.py` (Gradebook & Attendance) to use `<int:offering_id>` instead of `<model(...)>` to bypass strict Odoo ACL routing checks for Portal users.
+- [x] Refactor `examination.gradebook.action_load_students` to pull enrolments directly from the linked `registration.class.offering` to guarantee data consistency.
+- [ ] Verify the Gradebook now correctly loads the 3 students (Requires upgrading `Examination` module).

@@ -1,0 +1,6 @@
+- [ ] Empty POS-related `account_move` records
+- [ ] Empty POS-related `stock_picking` and `stock_move` records
+- [ ] Clear KDS transactional data (`restaurant_order_course`)
+- [ ] Truncate `pos_order` (cascades to lines and payments)
+- [ ] Truncate `pos_session`
+- [ ] Verify database state

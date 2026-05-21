@@ -1,0 +1,3 @@
+- [x] Update `online-ordering\src\App.jsx` to trigger location detection on `prompt` state
+- [x] Update `client\src\App.jsx` to request location permission on load
+- [x] Verify changes in both applications

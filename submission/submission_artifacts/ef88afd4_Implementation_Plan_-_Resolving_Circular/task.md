@@ -1,0 +1,4 @@
+- [x] Fix `&amp;&amp;` in Gradebook script
+- [x] Check and fix any `&amp;&amp;` in Attendance script
+- [x] Verify `&&` is used in all logical operations within scripts
+- [x] Confirm Gradebook exam selection works

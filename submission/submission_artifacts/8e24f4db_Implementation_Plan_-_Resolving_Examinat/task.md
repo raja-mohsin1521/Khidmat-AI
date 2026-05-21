@@ -1,0 +1,16 @@
+- [ ] Fix Academic Survey Module
+    - [ ] Create `academic_survey/security/survey_security.xml`
+    - [ ] Update `academic_survey/__manifest__.py`
+    - [ ] Update `academic_survey/security/ir.model.access.csv`
+- [ ] Remove `groups` attribute from buttons
+    - [ ] `odoo19_academy`
+    - [ ] `student`
+    - [ ] `sis`
+    - [ ] `registration`
+    - [ ] `examination`
+    - [ ] `faculty`
+    - [ ] `timetable_management`
+    - [ ] `academic_survey`
+- [ ] Finalize Odoo 19 Admin access
+    - [ ] Assign Admin/Root to all Manager groups
+- [ ] System Verification (CLI Upgrade)

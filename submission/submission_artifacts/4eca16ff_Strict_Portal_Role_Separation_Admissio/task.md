@@ -1,0 +1,4 @@
+- [ ] Remove `academy_mobile_api` from `sis/__manifest__.py` dependencies
+- [ ] Verify `academy_mobile_api/__manifest__.py` still depends on `sis`
+- [ ] Ask user to restart and upgrade modules
+- [ ] Verify portal accessibility

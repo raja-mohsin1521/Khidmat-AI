@@ -1,0 +1,5 @@
+- [x] Configure `.env` with 4 core color categories (Primary, Secondary, Text, Other)
+- [x] Update `App.jsx` to load and apply environment colors as CSS variables
+- [x] Update `index.css` to rely on the centralized CSS variables
+- [/] Audit components for hardcoded color values and replace with variables
+- [x] Verify Light/Dark mode consistency

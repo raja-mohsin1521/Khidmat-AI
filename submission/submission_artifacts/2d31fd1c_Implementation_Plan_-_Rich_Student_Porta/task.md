@@ -1,0 +1,7 @@
+- `[ ]` Update `portal_student.py` to fetch enrollment, exams, and fees data
+- `[x]` Implement `portal_student_profile` template (QWeb)
+- `[x]` Develop UI for Dashboard Tab
+- `[x]` Develop UI for Academic Tab
+- `[x]` Develop UI for Exams Tab 
+- `[x]` Develop UI for Finance Tab
+- `[x]` UI Testing and Data Verification with sample student profiler

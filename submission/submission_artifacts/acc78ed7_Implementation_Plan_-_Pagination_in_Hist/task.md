@@ -1,0 +1,8 @@
+- [x] Analyze the dataset and existing model
+- [x] Implement Random Forest training script with TF-IDF n-grams
+- [x] Train model on the 100K dataset
+- [x] Implement model persistence (joblib)
+- [x] Update API to load pre-trained model
+- [x] Fix Windows encoding issues
+- [x] Perform data augmentation to fix prediction bias
+- [x] Final verification and testing

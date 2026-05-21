@@ -1,0 +1,17 @@
+- `[x]` 1. Demo Mode
+  - `[x]` Add 'Demo Mode' button
+  - `[x]` Implement 11-step timeline
+  - `[x]` Create `docs/demo_mode_timeline.md`
+- `[x]` 2. Trace Viewer Overhaul
+  - `[x]` 3 Tabs: Live Trace, Full JSON, Summary
+  - `[x]` Share Trace button
+  - `[x]` Health indicator
+- `[x]` 3. Responsive Layout
+  - `[x]` Update breakpoints in `page.tsx`
+- `[x]` 4. Final UI Quality Pass
+  - `[x]` Header Logo and Footer
+  - `[x]` Custom SVG Map Markers
+  - `[x]` Enter-to-submit and Example chips
+- `[x]` 5. Demo Video Prep
+  - `[x]` Create `demo/seed_state.json`
+  - `[x]` Create `demo/RECORDING_CHECKLIST.md`

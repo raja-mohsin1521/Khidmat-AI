@@ -1,0 +1,3 @@
+- [x] Modify `_get_student` in `controllers/main.py` to allow student self-access
+- [x] Refactor and add date sheets to the student profile response
+- [x] Verify the updated profile response after restart

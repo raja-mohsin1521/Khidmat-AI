@@ -38,3 +38,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Local portable Android build tools
+.build-tools/
+*.apk

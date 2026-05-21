@@ -1,0 +1,9 @@
+- [/] Backend: Update Accounting model for recurrence
+- [ ] Backend: Update Notification model for EXPENSE_DUE type
+- [ ] Backend: Update Accounting controller (createExpense + getDueAlerts)
+- [ ] Backend: Setup basic cron job structure for expense reminders
+- [ ] Frontend: Standardize Sidebar permissions (Sidebar.jsx)
+- [ ] Frontend: Implement Dynamic Permissions UI in UsersPage.jsx
+- [ ] Frontend: Update ExpensesPage.jsx with recurrence fields
+- [ ] Frontend: Implement Dashboard due-date alerts
+- [ ] Verification: Test granular menu access and expense countdowns

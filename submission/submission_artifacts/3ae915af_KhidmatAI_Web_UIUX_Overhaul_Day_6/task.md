@@ -1,0 +1,22 @@
+- `[ ]` Task 1: Voice search bar integration in `page.tsx`
+    - `[ ]` Implement Web Speech API hook
+    - `[ ]` Add pulse/waveform animations
+    - `[ ]` Add typewriter effect for transcripts
+    - `[ ]` Implement TTS for search results
+- `[ ]` Task 2: Category filter chips in `page.tsx`
+    - `[ ]` Expand to 15 categories
+    - `[ ]` Implement filtering logic for providers and map
+    - `[ ]` Add selection animations
+- `[ ]` Task 3: Conversational Booking Modal
+    - `[ ]` Create `ConversationalBookingModal.tsx`
+    - `[ ]` Implement dual-pane layout
+    - `[ ]` Add live price countUp animation
+    - `[ ]` Implement multi-step chat flow
+    - `[ ]` Add confetti completion animation
+- `[ ]` Task 4: Trace Viewer "Voice" tab
+    - `[ ]` Update `TraceViewer.tsx`
+    - `[ ]` Implement waveform and transcript confidence highlighting
+- `[ ]` Task 5: Demo & Screenshots
+    - `[ ]` Run full demo
+    - `[ ]` Capture 6 magazine-quality screenshots
+    - `[ ]` Save to `docs/web_day6_screenshots/`

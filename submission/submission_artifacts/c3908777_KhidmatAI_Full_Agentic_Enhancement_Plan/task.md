@@ -1,0 +1,6 @@
+- [x] 1. Create `web/src/app/admin/page.tsx` (Admin Dashboard).
+- [x] 2. Complete `web/src/app/admin/workers/page.tsx` (Worker Approval Queue).
+- [x] 3. Create `web/src/app/worker/page.tsx` (Worker Portal).
+- [x] 4. Create `web/src/components/ChatPanel.tsx` (Chat Sidebar).
+- [x] 5. Update `web/src/components/BookingModal.tsx` and `web/src/components/TraceViewer.tsx` for Loyalty.
+- [x] 6. Final UI polish and screenshots.

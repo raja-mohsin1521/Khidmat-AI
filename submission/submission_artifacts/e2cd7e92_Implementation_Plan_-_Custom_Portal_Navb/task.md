@@ -1,0 +1,6 @@
+- [ ] Create `website_navbar_overrides.xml` to customize the navigation bar
+- [ ] Override `portal.user_dropdown` to hide 'My Account' and add 'Change Password'
+- [ ] Override `website.layout` to implement role-based dynamic links
+- [ ] Add `website_navbar_overrides.xml` to `__manifest__.py`
+- [ ] Verify navbar links for Student, Parent, and Faculty users
+- [ ] Finalize walkthrough

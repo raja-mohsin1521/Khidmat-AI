@@ -1,0 +1,6 @@
+- [x] Update `student_attendance` in `main.py`
+- [x] Add `student_enrolled_subjects` in `main.py`
+- [x] Add `student_date_sheets` in `main.py`
+- [x] Add `student_exam_results` in `main.py`
+- [x] Refine `student_profile` and `student_fees` in `main.py`
+- [x] Verify all endpoints
